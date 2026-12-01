@@ -1,0 +1,510 @@
+[
+ {
+  "market_id": "1.266265109",
+  "venue": "Clonmel 11:50",
+  "start": "2026-12-01T11:50:00Z",
+  "polled_at": "2026-12-01T11:30:20Z",
+  "mins_to_off": 19.7,
+  "status": "OPEN",
+  "inplay": false,
+  "total_matched": 29112.33,
+  "runners": [
+   {
+    "selection_id": 104400551,
+    "status": "ACTIVE",
+    "back": 4.2,
+    "lay_best": 4.4,
+    "ltp": 4.3
+   },
+   {
+    "selection_id": 84158545,
+    "status": "ACTIVE",
+    "back": 4.8,
+    "lay_best": 5.1,
+    "ltp": 4.9
+   },
+   {
+    "selection_id": 5535167,
+    "status": "ACTIVE",
+    "back": 6.2,
+    "lay_best": 6.4,
+    "ltp": 6.2
+   },
+   {
+    "selection_id": 93332464,
+    "status": "ACTIVE",
+    "back": 7.0,
+    "lay_best": 7.6,
+    "ltp": 7.2
+   },
+   {
+    "selection_id": 88991300,
+    "status": "ACTIVE",
+    "back": 9.6,
+    "lay_best": 9.8,
+    "ltp": 9.8
+   },
+   {
+    "selection_id": 68799527,
+    "status": "ACTIVE",
+    "back": 14.5,
+    "lay_best": 15.5,
+    "ltp": 14.5
+   },
+   {
+    "selection_id": 103639466,
+    "status": "ACTIVE",
+    "back": 15.0,
+    "lay_best": 19.5,
+    "ltp": 19.0
+   },
+   {
+    "selection_id": 101963900,
+    "status": "ACTIVE",
+    "back": 50.0,
+    "lay_best": 100.0,
+    "ltp": 65.0
+   },
+   {
+    "selection_id": 75061128,
+    "status": "ACTIVE",
+    "back": 95.0,
+    "lay_best": 190.0,
+    "ltp": 110.0
+   },
+   {
+    "selection_id": 103392119,
+    "status": "ACTIVE",
+    "back": 85.0,
+    "lay_best": 460.0,
+    "ltp": 140.0
+   },
+   {
+    "selection_id": 103547668,
+    "status": "ACTIVE",
+    "back": 70.0,
+    "lay_best": 240.0,
+    "ltp": 190.0
+   },
+   {
+    "selection_id": 95846165,
+    "status": "ACTIVE",
+    "back": 120.0,
+    "lay_best": 1000.0,
+    "ltp": 580.0
+   },
+   {
+    "selection_id": 6447109,
+    "status": "ACTIVE",
+    "back": 140.0,
+    "lay_best": 1000.0,
+    "ltp": 320.0
+   },
+   {
+    "selection_id": 82832107,
+    "status": "ACTIVE",
+    "back": 200.0,
+    "lay_best": 1000.0,
+    "ltp": 440.0
+   }
+  ]
+ },
+ {
+  "market_id": "1.266265109",
+  "venue": "Clonmel 11:50",
+  "start": "2026-12-01T11:50:00Z",
+  "polled_at": "2026-12-01T11:35:20Z",
+  "mins_to_off": 14.7,
+  "status": "OPEN",
+  "inplay": false,
+  "total_matched": 31939.21,
+  "runners": [
+   {
+    "selection_id": 104400551,
+    "status": "ACTIVE",
+    "back": 4.0,
+    "lay_best": 4.2,
+    "ltp": 4.0
+   },
+   {
+    "selection_id": 84158545,
+    "status": "ACTIVE",
+    "back": 5.2,
+    "lay_best": 5.5,
+    "ltp": 5.4
+   },
+   {
+    "selection_id": 5535167,
+    "status": "ACTIVE",
+    "back": 6.2,
+    "lay_best": 6.4,
+    "ltp": 6.2
+   },
+   {
+    "selection_id": 93332464,
+    "status": "ACTIVE",
+    "back": 6.8,
+    "lay_best": 7.2,
+    "ltp": 7.0
+   },
+   {
+    "selection_id": 88991300,
+    "status": "ACTIVE",
+    "back": 10.0,
+    "lay_best": 10.5,
+    "ltp": 10.0
+   },
+   {
+    "selection_id": 68799527,
+    "status": "ACTIVE",
+    "back": 14.5,
+    "lay_best": 15.5,
+    "ltp": 15.0
+   },
+   {
+    "selection_id": 103639466,
+    "status": "ACTIVE",
+    "back": 15.0,
+    "lay_best": 19.5,
+    "ltp": 16.5
+   },
+   {
+    "selection_id": 95846165,
+    "status": "ACTIVE",
+    "back": 130.0,
+    "lay_best": 1000.0,
+    "ltp": 320.0
+   },
+   {
+    "selection_id": 101963900,
+    "status": "ACTIVE",
+    "back": 50.0,
+    "lay_best": 65.0,
+    "ltp": 60.0
+   },
+   {
+    "selection_id": 103547668,
+    "status": "ACTIVE",
+    "back": 120.0,
+    "lay_best": 260.0,
+    "ltp": 170.0
+   },
+   {
+    "selection_id": 103392119,
+    "status": "ACTIVE",
+    "back": 95.0,
+    "lay_best": 460.0,
+    "ltp": 140.0
+   },
+   {
+    "selection_id": 75061128,
+    "status": "ACTIVE",
+    "back": 100.0,
+    "lay_best": 170.0,
+    "ltp": 120.0
+   },
+   {
+    "selection_id": 6447109,
+    "status": "ACTIVE",
+    "back": 140.0,
+    "lay_best": 1000.0,
+    "ltp": 380.0
+   },
+   {
+    "selection_id": 82832107,
+    "status": "ACTIVE",
+    "back": 220.0,
+    "lay_best": 1000.0,
+    "ltp": 450.0
+   }
+  ]
+ },
+ {
+  "market_id": "1.266265109",
+  "venue": "Clonmel 11:50",
+  "start": "2026-12-01T11:50:00Z",
+  "polled_at": "2026-12-01T11:40:21Z",
+  "mins_to_off": 9.6,
+  "status": "OPEN",
+  "inplay": false,
+  "total_matched": 38497.91,
+  "runners": [
+   {
+    "selection_id": 104400551,
+    "status": "ACTIVE",
+    "back": 4.6,
+    "lay_best": 4.8,
+    "ltp": 4.6
+   },
+   {
+    "selection_id": 84158545,
+    "status": "ACTIVE",
+    "back": 4.9,
+    "lay_best": 5.1,
+    "ltp": 5.0
+   },
+   {
+    "selection_id": 5535167,
+    "status": "ACTIVE",
+    "back": 6.4,
+    "lay_best": 6.6,
+    "ltp": 6.6
+   },
+   {
+    "selection_id": 93332464,
+    "status": "ACTIVE",
+    "back": 7.0,
+    "lay_best": 7.2,
+    "ltp": 7.2
+   },
+   {
+    "selection_id": 88991300,
+    "status": "ACTIVE",
+    "back": 9.8,
+    "lay_best": 10.0,
+    "ltp": 10.0
+   },
+   {
+    "selection_id": 68799527,
+    "status": "ACTIVE",
+    "back": 18.5,
+    "lay_best": 20.0,
+    "ltp": 18.5
+   },
+   {
+    "selection_id": 103639466,
+    "status": "ACTIVE",
+    "back": 10.0,
+    "lay_best": 11.5,
+    "ltp": 10.5
+   },
+   {
+    "selection_id": 95846165,
+    "status": "ACTIVE",
+    "back": 160.0,
+    "lay_best": 1000.0,
+    "ltp": 280.0
+   },
+   {
+    "selection_id": 101963900,
+    "status": "ACTIVE",
+    "back": 60.0,
+    "lay_best": 85.0,
+    "ltp": 65.0
+   },
+   {
+    "selection_id": 103547668,
+    "status": "ACTIVE",
+    "back": 120.0,
+    "lay_best": 280.0,
+    "ltp": 180.0
+   },
+   {
+    "selection_id": 103392119,
+    "status": "ACTIVE",
+    "back": 100.0,
+    "lay_best": 460.0,
+    "ltp": 170.0
+   },
+   {
+    "selection_id": 75061128,
+    "status": "ACTIVE",
+    "back": 95.0,
+    "lay_best": 220.0,
+    "ltp": 120.0
+   },
+   {
+    "selection_id": 6447109,
+    "status": "ACTIVE",
+    "back": 150.0,
+    "lay_best": 1000.0,
+    "ltp": 460.0
+   },
+   {
+    "selection_id": 82832107,
+    "status": "ACTIVE",
+    "back": 270.0,
+    "lay_best": 1000.0,
+    "ltp": 530.0
+   }
+  ]
+ },
+ {
+  "market_id": "1.266265109",
+  "venue": "Clonmel 11:50",
+  "start": "2026-12-01T11:50:00Z",
+  "polled_at": "2026-12-01T11:45:21Z",
+  "mins_to_off": 4.6,
+  "status": "OPEN",
+  "inplay": false,
+  "total_matched": 48412.61,
+  "runners": [
+   {
+    "selection_id": 104400551,
+    "status": "ACTIVE",
+    "back": 5.1,
+    "lay_best": 5.3,
+    "ltp": 5.1
+   },
+   {
+    "selection_id": 84158545,
+    "status": "ACTIVE",
+    "back": 4.8,
+    "lay_best": 5.0,
+    "ltp": 4.9
+   },
+   {
+    "selection_id": 5535167,
+    "status": "ACTIVE",
+    "back": 5.6,
+    "lay_best": 5.7,
+    "ltp": 5.7
+   },
+   {
+    "selection_id": 93332464,
+    "status": "ACTIVE",
+    "back": 7.4,
+    "lay_best": 7.6,
+    "ltp": 7.6
+   },
+   {
+    "selection_id": 88991300,
+    "status": "ACTIVE",
+    "back": 8.8,
+    "lay_best": 9.0,
+    "ltp": 8.8
+   },
+   {
+    "selection_id": 68799527,
+    "status": "ACTIVE",
+    "back": 18.0,
+    "lay_best": 18.5,
+    "ltp": 18.0
+   },
+   {
+    "selection_id": 103639466,
+    "status": "ACTIVE",
+    "back": 12.0,
+    "lay_best": 12.5,
+    "ltp": 12.0
+   },
+   {
+    "selection_id": 95846165,
+    "status": "ACTIVE",
+    "back": 180.0,
+    "lay_best": 1000.0,
+    "ltp": 230.0
+   },
+   {
+    "selection_id": 101963900,
+    "status": "ACTIVE",
+    "back": 55.0,
+    "lay_best": 70.0,
+    "ltp": 60.0
+   },
+   {
+    "selection_id": 103547668,
+    "status": "ACTIVE",
+    "back": 160.0,
+    "lay_best": 390.0,
+    "ltp": 190.0
+   },
+   {
+    "selection_id": 103392119,
+    "status": "ACTIVE",
+    "back": 140.0,
+    "lay_best": 330.0,
+    "ltp": 150.0
+   },
+   {
+    "selection_id": 75061128,
+    "status": "ACTIVE",
+    "back": 110.0,
+    "lay_best": 160.0,
+    "ltp": 130.0
+   },
+   {
+    "selection_id": 6447109,
+    "status": "ACTIVE",
+    "back": 200.0,
+    "lay_best": 1000.0,
+    "ltp": 300.0
+   },
+   {
+    "selection_id": 82832107,
+    "status": "ACTIVE",
+    "back": 190.0,
+    "lay_best": 1000.0,
+    "ltp": 280.0
+   }
+  ]
+ },
+ {
+  "market_id": "1.266217611",
+  "venue": "Southwell 12:10",
+  "start": "2026-12-01T12:10:00Z",
+  "polled_at": "2026-12-01T11:50:21Z",
+  "mins_to_off": 19.6,
+  "status": "OPEN",
+  "inplay": false,
+  "total_matched": 64748.16,
+  "runners": [
+   {
+    "selection_id": 62532421,
+    "status": "ACTIVE",
+    "back": 2.12,
+    "lay_best": 2.14,
+    "ltp": 2.12
+   },
+   {
+    "selection_id": 3512190,
+    "status": "ACTIVE",
+    "back": 8.0,
+    "lay_best": 8.2,
+    "ltp": 8.2
+   },
+   {
+    "selection_id": 48402614,
+    "status": "ACTIVE",
+    "back": 9.6,
+    "lay_best": 10.0,
+    "ltp": 9.8
+   },
+   {
+    "selection_id": 77111325,
+    "status": "ACTIVE",
+    "back": 9.8,
+    "lay_best": 10.0,
+    "ltp": 9.8
+   },
+   {
+    "selection_id": 69584729,
+    "status": "ACTIVE",
+    "back": 10.0,
+    "lay_best": 10.5,
+    "ltp": 10.0
+   },
+   {
+    "selection_id": 76590588,
+    "status": "ACTIVE",
+    "back": 17.5,
+    "lay_best": 18.5,
+    "ltp": 18.0
+   },
+   {
+    "selection_id": 39352348,
+    "status": "ACTIVE",
+    "back": 25.0,
+    "lay_best": 26.0,
+    "ltp": 25.0
+   },
+   {
+    "selection_id": 38907108,
+    "status": "ACTIVE",
+    "back": 75.0,
+    "lay_best": 95.0,
+    "ltp": 75.0
+   }
+  ]
+ }
+]
