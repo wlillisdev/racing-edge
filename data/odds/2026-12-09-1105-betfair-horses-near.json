@@ -1,0 +1,508 @@
+[
+ {
+  "market_id": "1.266599099",
+  "venue": "Lingfield 11:54",
+  "start": "2026-12-09T11:54:00Z",
+  "polled_at": "2026-12-09T11:35:26Z",
+  "mins_to_off": 18.6,
+  "status": "OPEN",
+  "inplay": false,
+  "total_matched": 50098.57,
+  "runners": [
+   {
+    "selection_id": 105328061,
+    "status": "ACTIVE",
+    "back": 2.32,
+    "lay_best": 2.34,
+    "ltp": 2.32
+   },
+   {
+    "selection_id": 105951261,
+    "status": "ACTIVE",
+    "back": 3.05,
+    "lay_best": 3.1,
+    "ltp": 3.1
+   },
+   {
+    "selection_id": 105951260,
+    "status": "ACTIVE",
+    "back": 7.0,
+    "lay_best": 7.4,
+    "ltp": 7.2
+   },
+   {
+    "selection_id": 99657127,
+    "status": "ACTIVE",
+    "back": 20.0,
+    "lay_best": 22.0,
+    "ltp": 21.0
+   },
+   {
+    "selection_id": 105450739,
+    "status": "ACTIVE",
+    "back": 38.0,
+    "lay_best": 46.0,
+    "ltp": 42.0
+   },
+   {
+    "selection_id": 965283,
+    "status": "ACTIVE",
+    "back": 55.0,
+    "lay_best": 350.0,
+    "ltp": 75.0
+   },
+   {
+    "selection_id": 105406857,
+    "status": "ACTIVE",
+    "back": 80.0,
+    "lay_best": 120.0,
+    "ltp": 95.0
+   },
+   {
+    "selection_id": 105450741,
+    "status": "ACTIVE",
+    "back": 120.0,
+    "lay_best": 750.0,
+    "ltp": 170.0
+   },
+   {
+    "selection_id": 914809,
+    "status": "ACTIVE",
+    "back": 250.0,
+    "lay_best": 1000.0,
+    "ltp": 490.0
+   },
+   {
+    "selection_id": 102378162,
+    "status": "ACTIVE",
+    "back": 270.0,
+    "lay_best": 1000.0,
+    "ltp": 620.0
+   }
+  ]
+ },
+ {
+  "market_id": "1.266599099",
+  "venue": "Lingfield 11:54",
+  "start": "2026-12-09T11:54:00Z",
+  "polled_at": "2026-12-09T11:40:26Z",
+  "mins_to_off": 13.6,
+  "status": "OPEN",
+  "inplay": false,
+  "total_matched": 57552.29,
+  "runners": [
+   {
+    "selection_id": 105328061,
+    "status": "ACTIVE",
+    "back": 2.42,
+    "lay_best": 2.46,
+    "ltp": 2.44
+   },
+   {
+    "selection_id": 105951261,
+    "status": "ACTIVE",
+    "back": 2.76,
+    "lay_best": 2.8,
+    "ltp": 2.78
+   },
+   {
+    "selection_id": 105951260,
+    "status": "ACTIVE",
+    "back": 7.8,
+    "lay_best": 8.0,
+    "ltp": 8.0
+   },
+   {
+    "selection_id": 99657127,
+    "status": "ACTIVE",
+    "back": 21.0,
+    "lay_best": 22.0,
+    "ltp": 21.0
+   },
+   {
+    "selection_id": 105450739,
+    "status": "ACTIVE",
+    "back": 38.0,
+    "lay_best": 44.0,
+    "ltp": 40.0
+   },
+   {
+    "selection_id": 965283,
+    "status": "ACTIVE",
+    "back": 60.0,
+    "lay_best": 350.0,
+    "ltp": 65.0
+   },
+   {
+    "selection_id": 105406857,
+    "status": "ACTIVE",
+    "back": 95.0,
+    "lay_best": 1000.0,
+    "ltp": 120.0
+   },
+   {
+    "selection_id": 105450741,
+    "status": "ACTIVE",
+    "back": 120.0,
+    "lay_best": 750.0,
+    "ltp": 210.0
+   },
+   {
+    "selection_id": 914809,
+    "status": "ACTIVE",
+    "back": 250.0,
+    "lay_best": 1000.0,
+    "ltp": 350.0
+   },
+   {
+    "selection_id": 102378162,
+    "status": "ACTIVE",
+    "back": 270.0,
+    "lay_best": 990.0,
+    "ltp": 370.0
+   }
+  ]
+ },
+ {
+  "market_id": "1.266598499",
+  "venue": "Hexham 12:01",
+  "start": "2026-12-09T12:01:00Z",
+  "polled_at": "2026-12-09T11:45:27Z",
+  "mins_to_off": 15.5,
+  "status": "OPEN",
+  "inplay": false,
+  "total_matched": 72345.16,
+  "runners": [
+   {
+    "selection_id": 91700292,
+    "status": "ACTIVE",
+    "back": 2.18,
+    "lay_best": 2.2,
+    "ltp": 2.18
+   },
+   {
+    "selection_id": 95778611,
+    "status": "ACTIVE",
+    "back": 3.65,
+    "lay_best": 3.75,
+    "ltp": 3.7
+   },
+   {
+    "selection_id": 94383922,
+    "status": "ACTIVE",
+    "back": 7.0,
+    "lay_best": 7.2,
+    "ltp": 7.0
+   },
+   {
+    "selection_id": 97047893,
+    "status": "ACTIVE",
+    "back": 20.0,
+    "lay_best": 22.0,
+    "ltp": 21.0
+   },
+   {
+    "selection_id": 105951257,
+    "status": "ACTIVE",
+    "back": 34.0,
+    "lay_best": 40.0,
+    "ltp": 34.0
+   },
+   {
+    "selection_id": 94333948,
+    "status": "ACTIVE",
+    "back": 42.0,
+    "lay_best": 44.0,
+    "ltp": 44.0
+   },
+   {
+    "selection_id": 104916192,
+    "status": "ACTIVE",
+    "back": 42.0,
+    "lay_best": 46.0,
+    "ltp": 44.0
+   },
+   {
+    "selection_id": 104838961,
+    "status": "ACTIVE",
+    "back": 90.0,
+    "lay_best": 130.0,
+    "ltp": 110.0
+   },
+   {
+    "selection_id": 105648206,
+    "status": "ACTIVE",
+    "back": 270.0,
+    "lay_best": 1000.0,
+    "ltp": 340.0
+   },
+   {
+    "selection_id": 98322010,
+    "status": "ACTIVE",
+    "back": 450.0,
+    "lay_best": 1000.0,
+    "ltp": 680.0
+   },
+   {
+    "selection_id": 92589924,
+    "status": "ACTIVE",
+    "back": 500.0,
+    "lay_best": 1000.0,
+    "ltp": 700.0
+   }
+  ]
+ },
+ {
+  "market_id": "1.266599099",
+  "venue": "Lingfield 11:54",
+  "start": "2026-12-09T11:54:00Z",
+  "polled_at": "2026-12-09T11:45:27Z",
+  "mins_to_off": 8.5,
+  "status": "OPEN",
+  "inplay": false,
+  "total_matched": 68995.3,
+  "runners": [
+   {
+    "selection_id": 105328061,
+    "status": "ACTIVE",
+    "back": 2.32,
+    "lay_best": 2.34,
+    "ltp": 2.32
+   },
+   {
+    "selection_id": 105951261,
+    "status": "ACTIVE",
+    "back": 2.74,
+    "lay_best": 2.76,
+    "ltp": 2.76
+   },
+   {
+    "selection_id": 105951260,
+    "status": "ACTIVE",
+    "back": 9.6,
+    "lay_best": 10.0,
+    "ltp": 9.8
+   },
+   {
+    "selection_id": 99657127,
+    "status": "ACTIVE",
+    "back": 21.0,
+    "lay_best": 23.0,
+    "ltp": 21.0
+   },
+   {
+    "selection_id": 105450739,
+    "status": "ACTIVE",
+    "back": 36.0,
+    "lay_best": 42.0,
+    "ltp": 40.0
+   },
+   {
+    "selection_id": 965283,
+    "status": "ACTIVE",
+    "back": 60.0,
+    "lay_best": 310.0,
+    "ltp": 65.0
+   },
+   {
+    "selection_id": 105406857,
+    "status": "ACTIVE",
+    "back": 90.0,
+    "lay_best": 690.0,
+    "ltp": 100.0
+   },
+   {
+    "selection_id": 105450741,
+    "status": "ACTIVE",
+    "back": 100.0,
+    "lay_best": 980.0,
+    "ltp": 170.0
+   },
+   {
+    "selection_id": 914809,
+    "status": "ACTIVE",
+    "back": 270.0,
+    "lay_best": 1000.0,
+    "ltp": 400.0
+   },
+   {
+    "selection_id": 102378162,
+    "status": "ACTIVE",
+    "back": 250.0,
+    "lay_best": 990.0,
+    "ltp": 500.0
+   }
+  ]
+ },
+ {
+  "market_id": "1.266598499",
+  "venue": "Hexham 12:01",
+  "start": "2026-12-09T12:01:00Z",
+  "polled_at": "2026-12-09T11:50:27Z",
+  "mins_to_off": 10.5,
+  "status": "OPEN",
+  "inplay": false,
+  "total_matched": 87704.04,
+  "runners": [
+   {
+    "selection_id": 91700292,
+    "status": "ACTIVE",
+    "back": 2.16,
+    "lay_best": 2.18,
+    "ltp": 2.18
+   },
+   {
+    "selection_id": 95778611,
+    "status": "ACTIVE",
+    "back": 3.9,
+    "lay_best": 4.0,
+    "ltp": 3.95
+   },
+   {
+    "selection_id": 94383922,
+    "status": "ACTIVE",
+    "back": 6.8,
+    "lay_best": 7.0,
+    "ltp": 6.8
+   },
+   {
+    "selection_id": 97047893,
+    "status": "ACTIVE",
+    "back": 19.0,
+    "lay_best": 20.0,
+    "ltp": 19.5
+   },
+   {
+    "selection_id": 105951257,
+    "status": "ACTIVE",
+    "back": 34.0,
+    "lay_best": 38.0,
+    "ltp": 34.0
+   },
+   {
+    "selection_id": 94333948,
+    "status": "ACTIVE",
+    "back": 42.0,
+    "lay_best": 44.0,
+    "ltp": 42.0
+   },
+   {
+    "selection_id": 104916192,
+    "status": "ACTIVE",
+    "back": 40.0,
+    "lay_best": 46.0,
+    "ltp": 44.0
+   },
+   {
+    "selection_id": 104838961,
+    "status": "ACTIVE",
+    "back": 100.0,
+    "lay_best": 120.0,
+    "ltp": 110.0
+   },
+   {
+    "selection_id": 105648206,
+    "status": "ACTIVE",
+    "back": 240.0,
+    "lay_best": 1000.0,
+    "ltp": 330.0
+   },
+   {
+    "selection_id": 98322010,
+    "status": "ACTIVE",
+    "back": 420.0,
+    "lay_best": 1000.0,
+    "ltp": 660.0
+   },
+   {
+    "selection_id": 92589924,
+    "status": "ACTIVE",
+    "back": 500.0,
+    "lay_best": null,
+    "ltp": 1000.0
+   }
+  ]
+ },
+ {
+  "market_id": "1.266599099",
+  "venue": "Lingfield 11:54",
+  "start": "2026-12-09T11:54:00Z",
+  "polled_at": "2026-12-09T11:50:27Z",
+  "mins_to_off": 3.5,
+  "status": "OPEN",
+  "inplay": false,
+  "total_matched": 85226.24,
+  "runners": [
+   {
+    "selection_id": 105328061,
+    "status": "ACTIVE",
+    "back": 2.2,
+    "lay_best": 2.22,
+    "ltp": 2.2
+   },
+   {
+    "selection_id": 105951261,
+    "status": "ACTIVE",
+    "back": 2.96,
+    "lay_best": 3.0,
+    "ltp": 2.96
+   },
+   {
+    "selection_id": 105951260,
+    "status": "ACTIVE",
+    "back": 9.4,
+    "lay_best": 9.6,
+    "ltp": 9.4
+   },
+   {
+    "selection_id": 99657127,
+    "status": "ACTIVE",
+    "back": 21.0,
+    "lay_best": 22.0,
+    "ltp": 21.0
+   },
+   {
+    "selection_id": 105450739,
+    "status": "ACTIVE",
+    "back": 30.0,
+    "lay_best": 34.0,
+    "ltp": 32.0
+   },
+   {
+    "selection_id": 965283,
+    "status": "ACTIVE",
+    "back": 70.0,
+    "lay_best": 130.0,
+    "ltp": 75.0
+   },
+   {
+    "selection_id": 105406857,
+    "status": "ACTIVE",
+    "back": 90.0,
+    "lay_best": 140.0,
+    "ltp": 110.0
+   },
+   {
+    "selection_id": 105450741,
+    "status": "ACTIVE",
+    "back": 170.0,
+    "lay_best": 1000.0,
+    "ltp": 190.0
+   },
+   {
+    "selection_id": 914809,
+    "status": "ACTIVE",
+    "back": 270.0,
+    "lay_best": 1000.0,
+    "ltp": 450.0
+   },
+   {
+    "selection_id": 102378162,
+    "status": "ACTIVE",
+    "back": 300.0,
+    "lay_best": 1000.0,
+    "ltp": 490.0
+   }
+  ]
+ }
+]
