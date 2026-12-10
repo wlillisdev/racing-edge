@@ -1,0 +1,506 @@
+[
+ {
+  "market_id": "1.266641841",
+  "venue": "Chelmsford City 19:30",
+  "start": "2026-12-10T19:30:00Z",
+  "polled_at": "2026-12-10T19:10:21Z",
+  "mins_to_off": 19.6,
+  "status": "OPEN",
+  "inplay": false,
+  "total_matched": 46890.88,
+  "runners": [
+   {
+    "selection_id": 1061295,
+    "status": "ACTIVE",
+    "back": 3.0,
+    "lay_best": 3.05,
+    "ltp": 3.05
+   },
+   {
+    "selection_id": 93881941,
+    "status": "ACTIVE",
+    "back": 3.15,
+    "lay_best": 3.2,
+    "ltp": 3.2
+   },
+   {
+    "selection_id": 87143380,
+    "status": "ACTIVE",
+    "back": 5.5,
+    "lay_best": 5.6,
+    "ltp": 5.6
+   },
+   {
+    "selection_id": 98612080,
+    "status": "ACTIVE",
+    "back": 6.4,
+    "lay_best": 6.6,
+    "ltp": 6.6
+   },
+   {
+    "selection_id": 101560803,
+    "status": "ACTIVE",
+    "back": 80.0,
+    "lay_best": 95.0,
+    "ltp": 80.0
+   },
+   {
+    "selection_id": 105479204,
+    "status": "ACTIVE",
+    "back": 110.0,
+    "lay_best": 180.0,
+    "ltp": 110.0
+   },
+   {
+    "selection_id": 105573960,
+    "status": "ACTIVE",
+    "back": 330.0,
+    "lay_best": 1000.0,
+    "ltp": 390.0
+   },
+   {
+    "selection_id": 100091840,
+    "status": "ACTIVE",
+    "back": 430.0,
+    "lay_best": 910.0,
+    "ltp": 750.0
+   },
+   {
+    "selection_id": 104256635,
+    "status": "ACTIVE",
+    "back": 570.0,
+    "lay_best": 1000.0,
+    "ltp": 630.0
+   }
+  ]
+ },
+ {
+  "market_id": "1.266641841",
+  "venue": "Chelmsford City 19:30",
+  "start": "2026-12-10T19:30:00Z",
+  "polled_at": "2026-12-10T19:15:21Z",
+  "mins_to_off": 14.6,
+  "status": "OPEN",
+  "inplay": false,
+  "total_matched": 58941.61,
+  "runners": [
+   {
+    "selection_id": 1061295,
+    "status": "ACTIVE",
+    "back": 3.0,
+    "lay_best": 3.05,
+    "ltp": 3.05
+   },
+   {
+    "selection_id": 93881941,
+    "status": "ACTIVE",
+    "back": 3.25,
+    "lay_best": 3.3,
+    "ltp": 3.25
+   },
+   {
+    "selection_id": 87143380,
+    "status": "ACTIVE",
+    "back": 5.2,
+    "lay_best": 5.3,
+    "ltp": 5.2
+   },
+   {
+    "selection_id": 98612080,
+    "status": "ACTIVE",
+    "back": 6.6,
+    "lay_best": 6.8,
+    "ltp": 6.6
+   },
+   {
+    "selection_id": 101560803,
+    "status": "ACTIVE",
+    "back": 70.0,
+    "lay_best": 90.0,
+    "ltp": 80.0
+   },
+   {
+    "selection_id": 105479204,
+    "status": "ACTIVE",
+    "back": 95.0,
+    "lay_best": 130.0,
+    "ltp": 110.0
+   },
+   {
+    "selection_id": 105573960,
+    "status": "ACTIVE",
+    "back": 340.0,
+    "lay_best": 700.0,
+    "ltp": 400.0
+   },
+   {
+    "selection_id": 100091840,
+    "status": "ACTIVE",
+    "back": 410.0,
+    "lay_best": 900.0,
+    "ltp": 680.0
+   },
+   {
+    "selection_id": 104256635,
+    "status": "ACTIVE",
+    "back": 550.0,
+    "lay_best": 900.0,
+    "ltp": 680.0
+   }
+  ]
+ },
+ {
+  "market_id": "1.266641841",
+  "venue": "Chelmsford City 19:30",
+  "start": "2026-12-10T19:30:00Z",
+  "polled_at": "2026-12-10T19:20:21Z",
+  "mins_to_off": 9.6,
+  "status": "OPEN",
+  "inplay": false,
+  "total_matched": 69777.33,
+  "runners": [
+   {
+    "selection_id": 1061295,
+    "status": "ACTIVE",
+    "back": 3.0,
+    "lay_best": 3.05,
+    "ltp": 3.0
+   },
+   {
+    "selection_id": 93881941,
+    "status": "ACTIVE",
+    "back": 3.25,
+    "lay_best": 3.35,
+    "ltp": 3.3
+   },
+   {
+    "selection_id": 87143380,
+    "status": "ACTIVE",
+    "back": 5.2,
+    "lay_best": 5.3,
+    "ltp": 5.1
+   },
+   {
+    "selection_id": 98612080,
+    "status": "ACTIVE",
+    "back": 6.8,
+    "lay_best": 7.2,
+    "ltp": 6.8
+   },
+   {
+    "selection_id": 101560803,
+    "status": "ACTIVE",
+    "back": 50.0,
+    "lay_best": 70.0,
+    "ltp": 60.0
+   },
+   {
+    "selection_id": 105479204,
+    "status": "ACTIVE",
+    "back": 95.0,
+    "lay_best": 140.0,
+    "ltp": 110.0
+   },
+   {
+    "selection_id": 105573960,
+    "status": "ACTIVE",
+    "back": 320.0,
+    "lay_best": 700.0,
+    "ltp": 390.0
+   },
+   {
+    "selection_id": 100091840,
+    "status": "ACTIVE",
+    "back": 410.0,
+    "lay_best": 900.0,
+    "ltp": 700.0
+   },
+   {
+    "selection_id": 104256635,
+    "status": "ACTIVE",
+    "back": 540.0,
+    "lay_best": 900.0,
+    "ltp": 630.0
+   }
+  ]
+ },
+ {
+  "market_id": "1.266641841",
+  "venue": "Chelmsford City 19:30",
+  "start": "2026-12-10T19:30:00Z",
+  "polled_at": "2026-12-10T19:25:22Z",
+  "mins_to_off": 4.6,
+  "status": "OPEN",
+  "inplay": false,
+  "total_matched": 86335.09,
+  "runners": [
+   {
+    "selection_id": 1061295,
+    "status": "ACTIVE",
+    "back": 3.15,
+    "lay_best": 3.2,
+    "ltp": 3.15
+   },
+   {
+    "selection_id": 93881941,
+    "status": "ACTIVE",
+    "back": 3.15,
+    "lay_best": 3.2,
+    "ltp": 3.2
+   },
+   {
+    "selection_id": 87143380,
+    "status": "ACTIVE",
+    "back": 5.3,
+    "lay_best": 5.4,
+    "ltp": 5.4
+   },
+   {
+    "selection_id": 98612080,
+    "status": "ACTIVE",
+    "back": 6.4,
+    "lay_best": 6.6,
+    "ltp": 6.6
+   },
+   {
+    "selection_id": 101560803,
+    "status": "ACTIVE",
+    "back": 65.0,
+    "lay_best": 85.0,
+    "ltp": 75.0
+   },
+   {
+    "selection_id": 105479204,
+    "status": "ACTIVE",
+    "back": 70.0,
+    "lay_best": 80.0,
+    "ltp": 75.0
+   },
+   {
+    "selection_id": 105573960,
+    "status": "ACTIVE",
+    "back": 290.0,
+    "lay_best": 700.0,
+    "ltp": 370.0
+   },
+   {
+    "selection_id": 100091840,
+    "status": "ACTIVE",
+    "back": 400.0,
+    "lay_best": 900.0,
+    "ltp": 530.0
+   },
+   {
+    "selection_id": 104256635,
+    "status": "ACTIVE",
+    "back": 540.0,
+    "lay_best": 900.0,
+    "ltp": 640.0
+   }
+  ]
+ },
+ {
+  "market_id": "1.266641848",
+  "venue": "Chelmsford City 20:00",
+  "start": "2026-12-10T20:00:00Z",
+  "polled_at": "2026-12-10T19:40:22Z",
+  "mins_to_off": 19.6,
+  "status": "OPEN",
+  "inplay": false,
+  "total_matched": 84049.51,
+  "runners": [
+   {
+    "selection_id": 77626712,
+    "status": "ACTIVE",
+    "back": 3.8,
+    "lay_best": 3.85,
+    "ltp": 3.8
+   },
+   {
+    "selection_id": 27961303,
+    "status": "ACTIVE",
+    "back": 3.45,
+    "lay_best": 3.5,
+    "ltp": 3.5
+   },
+   {
+    "selection_id": 16396158,
+    "status": "ACTIVE",
+    "back": 6.0,
+    "lay_best": 6.2,
+    "ltp": 6.2
+   },
+   {
+    "selection_id": 82550989,
+    "status": "ACTIVE",
+    "back": 7.8,
+    "lay_best": 8.0,
+    "ltp": 8.0
+   },
+   {
+    "selection_id": 42230284,
+    "status": "ACTIVE",
+    "back": 10.0,
+    "lay_best": 10.5,
+    "ltp": 10.5
+   },
+   {
+    "selection_id": 85907638,
+    "status": "ACTIVE",
+    "back": 15.5,
+    "lay_best": 16.5,
+    "ltp": 15.5
+   },
+   {
+    "selection_id": 45969097,
+    "status": "ACTIVE",
+    "back": 190.0,
+    "lay_best": 340.0,
+    "ltp": 230.0
+   },
+   {
+    "selection_id": 36666998,
+    "status": "REMOVED",
+    "back": null,
+    "lay_best": null,
+    "ltp": null
+   }
+  ]
+ },
+ {
+  "market_id": "1.266641848",
+  "venue": "Chelmsford City 20:00",
+  "start": "2026-12-10T20:00:00Z",
+  "polled_at": "2026-12-10T19:45:22Z",
+  "mins_to_off": 14.6,
+  "status": "OPEN",
+  "inplay": false,
+  "total_matched": 95821.29,
+  "runners": [
+   {
+    "selection_id": 77626712,
+    "status": "ACTIVE",
+    "back": 3.95,
+    "lay_best": 4.0,
+    "ltp": 4.0
+   },
+   {
+    "selection_id": 27961303,
+    "status": "ACTIVE",
+    "back": 3.3,
+    "lay_best": 3.35,
+    "ltp": 3.35
+   },
+   {
+    "selection_id": 16396158,
+    "status": "ACTIVE",
+    "back": 5.9,
+    "lay_best": 6.0,
+    "ltp": 5.9
+   },
+   {
+    "selection_id": 82550989,
+    "status": "ACTIVE",
+    "back": 8.0,
+    "lay_best": 8.4,
+    "ltp": 8.2
+   },
+   {
+    "selection_id": 42230284,
+    "status": "ACTIVE",
+    "back": 10.0,
+    "lay_best": 10.5,
+    "ltp": 10.0
+   },
+   {
+    "selection_id": 85907638,
+    "status": "ACTIVE",
+    "back": 16.5,
+    "lay_best": 17.0,
+    "ltp": 16.5
+   },
+   {
+    "selection_id": 45969097,
+    "status": "ACTIVE",
+    "back": 180.0,
+    "lay_best": 320.0,
+    "ltp": 240.0
+   },
+   {
+    "selection_id": 36666998,
+    "status": "REMOVED",
+    "back": null,
+    "lay_best": null,
+    "ltp": null
+   }
+  ]
+ },
+ {
+  "market_id": "1.266641848",
+  "venue": "Chelmsford City 20:00",
+  "start": "2026-12-10T20:00:00Z",
+  "polled_at": "2026-12-10T19:50:22Z",
+  "mins_to_off": 9.6,
+  "status": "OPEN",
+  "inplay": false,
+  "total_matched": 110232.7,
+  "runners": [
+   {
+    "selection_id": 77626712,
+    "status": "ACTIVE",
+    "back": 3.8,
+    "lay_best": 3.9,
+    "ltp": 3.85
+   },
+   {
+    "selection_id": 27961303,
+    "status": "ACTIVE",
+    "back": 3.45,
+    "lay_best": 3.5,
+    "ltp": 3.5
+   },
+   {
+    "selection_id": 16396158,
+    "status": "ACTIVE",
+    "back": 6.0,
+    "lay_best": 6.2,
+    "ltp": 6.0
+   },
+   {
+    "selection_id": 82550989,
+    "status": "ACTIVE",
+    "back": 7.4,
+    "lay_best": 7.6,
+    "ltp": 7.6
+   },
+   {
+    "selection_id": 42230284,
+    "status": "ACTIVE",
+    "back": 10.0,
+    "lay_best": 10.5,
+    "ltp": 10.0
+   },
+   {
+    "selection_id": 85907638,
+    "status": "ACTIVE",
+    "back": 17.0,
+    "lay_best": 18.0,
+    "ltp": 17.5
+   },
+   {
+    "selection_id": 45969097,
+    "status": "ACTIVE",
+    "back": 180.0,
+    "lay_best": 280.0,
+    "ltp": 210.0
+   },
+   {
+    "selection_id": 36666998,
+    "status": "REMOVED",
+    "back": null,
+    "lay_best": null,
+    "ltp": null
+   }
+  ]
+ }
+]
