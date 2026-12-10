@@ -1,0 +1,324 @@
+[
+ {
+  "market_id": "1.266641817",
+  "venue": "Chelmsford City 17:30",
+  "start": "2026-12-10T17:30:00Z",
+  "polled_at": "2026-12-10T17:10:22Z",
+  "mins_to_off": 19.6,
+  "status": "OPEN",
+  "inplay": false,
+  "total_matched": 33941.68,
+  "runners": [
+   {
+    "selection_id": 98684678,
+    "status": "ACTIVE",
+    "back": 1.93,
+    "lay_best": 1.95,
+    "ltp": 1.93
+   },
+   {
+    "selection_id": 2159720,
+    "status": "ACTIVE",
+    "back": 5.6,
+    "lay_best": 5.7,
+    "ltp": 5.7
+   },
+   {
+    "selection_id": 104121087,
+    "status": "ACTIVE",
+    "back": 5.8,
+    "lay_best": 6.0,
+    "ltp": 5.9
+   },
+   {
+    "selection_id": 50733572,
+    "status": "ACTIVE",
+    "back": 7.2,
+    "lay_best": 7.4,
+    "ltp": 7.2
+   }
+  ]
+ },
+ {
+  "market_id": "1.266641817",
+  "venue": "Chelmsford City 17:30",
+  "start": "2026-12-10T17:30:00Z",
+  "polled_at": "2026-12-10T17:15:23Z",
+  "mins_to_off": 14.6,
+  "status": "OPEN",
+  "inplay": false,
+  "total_matched": 48134.48,
+  "runners": [
+   {
+    "selection_id": 98684678,
+    "status": "ACTIVE",
+    "back": 1.92,
+    "lay_best": 1.93,
+    "ltp": 1.92
+   },
+   {
+    "selection_id": 2159720,
+    "status": "ACTIVE",
+    "back": 5.3,
+    "lay_best": 5.4,
+    "ltp": 5.4
+   },
+   {
+    "selection_id": 104121087,
+    "status": "ACTIVE",
+    "back": 5.8,
+    "lay_best": 5.9,
+    "ltp": 5.8
+   },
+   {
+    "selection_id": 50733572,
+    "status": "ACTIVE",
+    "back": 8.0,
+    "lay_best": 8.2,
+    "ltp": 8.2
+   }
+  ]
+ },
+ {
+  "market_id": "1.266641817",
+  "venue": "Chelmsford City 17:30",
+  "start": "2026-12-10T17:30:00Z",
+  "polled_at": "2026-12-10T17:20:23Z",
+  "mins_to_off": 9.6,
+  "status": "OPEN",
+  "inplay": false,
+  "total_matched": 64308.31,
+  "runners": [
+   {
+    "selection_id": 98684678,
+    "status": "ACTIVE",
+    "back": 1.84,
+    "lay_best": 1.85,
+    "ltp": 1.85
+   },
+   {
+    "selection_id": 2159720,
+    "status": "ACTIVE",
+    "back": 5.5,
+    "lay_best": 5.6,
+    "ltp": 5.6
+   },
+   {
+    "selection_id": 104121087,
+    "status": "ACTIVE",
+    "back": 6.4,
+    "lay_best": 6.6,
+    "ltp": 6.4
+   },
+   {
+    "selection_id": 50733572,
+    "status": "ACTIVE",
+    "back": 8.0,
+    "lay_best": 8.4,
+    "ltp": 8.4
+   }
+  ]
+ },
+ {
+  "market_id": "1.266641817",
+  "venue": "Chelmsford City 17:30",
+  "start": "2026-12-10T17:30:00Z",
+  "polled_at": "2026-12-10T17:25:23Z",
+  "mins_to_off": 4.6,
+  "status": "OPEN",
+  "inplay": false,
+  "total_matched": 122242.01,
+  "runners": [
+   {
+    "selection_id": 98684678,
+    "status": "ACTIVE",
+    "back": 1.87,
+    "lay_best": 1.88,
+    "ltp": 1.87
+   },
+   {
+    "selection_id": 2159720,
+    "status": "ACTIVE",
+    "back": 6.8,
+    "lay_best": 7.0,
+    "ltp": 6.8
+   },
+   {
+    "selection_id": 104121087,
+    "status": "ACTIVE",
+    "back": 5.4,
+    "lay_best": 5.6,
+    "ltp": 5.5
+   },
+   {
+    "selection_id": 50733572,
+    "status": "ACTIVE",
+    "back": 7.0,
+    "lay_best": 7.2,
+    "ltp": 7.0
+   }
+  ]
+ },
+ {
+  "market_id": "1.266641821",
+  "venue": "Chelmsford City 18:00",
+  "start": "2026-12-10T18:00:00Z",
+  "polled_at": "2026-12-10T17:40:24Z",
+  "mins_to_off": 19.6,
+  "status": "OPEN",
+  "inplay": false,
+  "total_matched": 44639.1,
+  "runners": [
+   {
+    "selection_id": 28230527,
+    "status": "ACTIVE",
+    "back": 1.55,
+    "lay_best": 1.56,
+    "ltp": 1.55
+   },
+   {
+    "selection_id": 100834065,
+    "status": "ACTIVE",
+    "back": 6.4,
+    "lay_best": 6.6,
+    "ltp": 6.6
+   },
+   {
+    "selection_id": 105979449,
+    "status": "ACTIVE",
+    "back": 10.5,
+    "lay_best": 11.0,
+    "ltp": 11.0
+   },
+   {
+    "selection_id": 104256626,
+    "status": "ACTIVE",
+    "back": 11.0,
+    "lay_best": 11.5,
+    "ltp": 11.0
+   },
+   {
+    "selection_id": 105979448,
+    "status": "ACTIVE",
+    "back": 44.0,
+    "lay_best": 48.0,
+    "ltp": 48.0
+   },
+   {
+    "selection_id": 99252372,
+    "status": "ACTIVE",
+    "back": 180.0,
+    "lay_best": 260.0,
+    "ltp": 200.0
+   }
+  ]
+ },
+ {
+  "market_id": "1.266641821",
+  "venue": "Chelmsford City 18:00",
+  "start": "2026-12-10T18:00:00Z",
+  "polled_at": "2026-12-10T17:45:24Z",
+  "mins_to_off": 14.6,
+  "status": "OPEN",
+  "inplay": false,
+  "total_matched": 55210.39,
+  "runners": [
+   {
+    "selection_id": 28230527,
+    "status": "ACTIVE",
+    "back": 1.57,
+    "lay_best": 1.58,
+    "ltp": 1.58
+   },
+   {
+    "selection_id": 100834065,
+    "status": "ACTIVE",
+    "back": 6.4,
+    "lay_best": 6.6,
+    "ltp": 6.4
+   },
+   {
+    "selection_id": 105979449,
+    "status": "ACTIVE",
+    "back": 10.0,
+    "lay_best": 10.5,
+    "ltp": 10.0
+   },
+   {
+    "selection_id": 104256626,
+    "status": "ACTIVE",
+    "back": 11.0,
+    "lay_best": 11.5,
+    "ltp": 11.5
+   },
+   {
+    "selection_id": 105979448,
+    "status": "ACTIVE",
+    "back": 48.0,
+    "lay_best": 55.0,
+    "ltp": 50.0
+   },
+   {
+    "selection_id": 99252372,
+    "status": "ACTIVE",
+    "back": 160.0,
+    "lay_best": 260.0,
+    "ltp": 190.0
+   }
+  ]
+ },
+ {
+  "market_id": "1.266641821",
+  "venue": "Chelmsford City 18:00",
+  "start": "2026-12-10T18:00:00Z",
+  "polled_at": "2026-12-10T17:50:24Z",
+  "mins_to_off": 9.6,
+  "status": "OPEN",
+  "inplay": false,
+  "total_matched": 70051.44,
+  "runners": [
+   {
+    "selection_id": 28230527,
+    "status": "ACTIVE",
+    "back": 1.55,
+    "lay_best": 1.56,
+    "ltp": 1.56
+   },
+   {
+    "selection_id": 100834065,
+    "status": "ACTIVE",
+    "back": 6.6,
+    "lay_best": 6.8,
+    "ltp": 6.6
+   },
+   {
+    "selection_id": 105979449,
+    "status": "ACTIVE",
+    "back": 10.5,
+    "lay_best": 11.0,
+    "ltp": 10.5
+   },
+   {
+    "selection_id": 104256626,
+    "status": "ACTIVE",
+    "back": 10.5,
+    "lay_best": 11.0,
+    "ltp": 10.5
+   },
+   {
+    "selection_id": 105979448,
+    "status": "ACTIVE",
+    "back": 50.0,
+    "lay_best": 55.0,
+    "ltp": 50.0
+   },
+   {
+    "selection_id": 99252372,
+    "status": "ACTIVE",
+    "back": 160.0,
+    "lay_best": 260.0,
+    "ltp": 180.0
+   }
+  ]
+ }
+]
