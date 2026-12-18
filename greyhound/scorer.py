@@ -671,6 +671,37 @@ def score_race(race: dict, track=None, bias: dict | None = None) -> dict:
         reverse=True,
     )
     pace = _pace_map(scores, distance, track)
+    # Chaos adjustment (Cork 03-Jul lesson, both flagged races ran to it):
+    # a crowded first bend punishes dogs whose case NEEDS the break and
+    # rewards proven closers who pick through the wreckage. R6: pick
+    # Midian Saki (front-runner, T5) SlAw-NvShw; winner Rustys Prince,
+    # the field's best closer, "ChlRi, LdNrL". R2: wide dog cleared the
+    # scramble while the railers scrimmaged.
+    if pace["crowding_risk"]:
+        for s in scores:
+            strong_finishes = sum(
+                1 for r in s.runs[:3]
+                if any(t in (r.get("comment") or "").lower().replace(" ", "")
+                       for t in _FINISH_STRONG)
+            )
+            if s.components.get("run_line", 0) >= 2.5 or strong_finishes >= 2:
+                s.components["chaos"] = 3.0
+                s.flags.append("closer — a messy bend plays to him")
+            elif (s.components.get("early_pace", 0) >= 20 and s.trap >= 4):
+                s.components["chaos"] = -3.0
+                s.flags.append("needs the break from out there — one slow step and it's over")
+            else:
+                s.components["chaos"] = 0.0
+        ranked = sorted(
+            scores,
+            key=lambda s: (
+                s.total,
+                s.components.get("time_form", 0),
+                s.components.get("early_pace", 0),
+                s.components.get("consistency", 0),
+            ),
+            reverse=True,
+        )
     top = ranked[0]
     return {
         "race_no": race.get("race_no"),

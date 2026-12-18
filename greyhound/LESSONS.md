@@ -61,6 +61,47 @@ Bias table at 1/30. Do not act on it yet.
 
 ---
 
+## 2026-07-03 — Cork R6 (A4 525): engine pick 5th, winner was our 5th at 4/1
+
+**Result:** 1st Rustys Prince (T3, 4/1, "ChlRi, LdNrL"), 2nd FEED ME
+QUAVERS (T2, 2/1 — a RESERVE, Zan was withdrawn), 3rd Canadian Coghlan,
+4th Boherash Silin (4/5 FAVOURITE, "LckEP, RnOn"), 5th Midian Saki
+(engine pick, "SlAw, NvShw"), 6th Lahana Dash. Win time 29.12.
+
+**Lesson 7 — CHECK FINAL DECLARATIONS.** The card was scored with Zan in
+T2; a reserve ran instead and finished 2nd at 2/1. A scored card is
+stale the moment a reserve comes in — re-check runners before the off,
+and treat any trap whose name changed as unscored.
+
+**Lesson 8 — chaos races play to closers, not to break-dependent speed.**
+Both crowding-flagged races tonight ran to the same script: R2 won by
+the wide dog clearing the scramble; R6 won by the field's best closer
+(Rustys Prince — our top run_line gainer bar Silin, beaten by Saki with
+a "Crd 1" excuse last time) while our front-runner pick missed the break
+from T5 and was never seen. *Encoded: chaos adjustment in
+crowding-flagged races — +3 proven closers, −3 break-dependent speed
+dogs drawn T4–T6.*
+
+**Lesson 9 — the crowding flag earned its keep.** The engine said LOW
+confidence and "expect trouble at the bend"; the market sent Silin off
+at 4/5 and she finished 4th. We were wrong WITH the market, in a race we
+had labelled a coin flip. Confidence grades are working; respect them
+in staking.
+
+**Lesson 10 — trouble form reverses.** Prince was beaten 2.5L by Saki
+three weeks earlier with "Crd 1" — the excuse said the margin lied, and
+the form duly reversed at 4/1 vs the dog that beat him. The comments
+component saw it (+2.5); it was outweighed. Watch whether excuse-laden
+reversals keep winning before reweighting.
+
+**Score vs result so far (2 races):** engine picks 5th and 5th; but the
+engine's structural reads (crowding, excuses, closers) described both
+races accurately. The failure mode both times: the TOP-SCORE pick, not
+the race read. Selection logic needs the calibration data more than the
+components do.
+
+---
+
 ## 2026-07-03 — teaching session (pre-results), source: the owner
 
 The human patterns encoded this session, in his words paraphrased:

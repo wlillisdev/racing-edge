@@ -48,44 +48,18 @@
         "crowding_risk": true
       },
       "selection": {
-        "trap": 5,
-        "name": "Midian Saki",
-        "score": 86.5,
+        "trap": 1,
+        "name": "Boherash Silin",
+        "score": 89.0,
         "confidence": "LOW"
       },
       "runners": [
         {
           "rank": 1,
-          "trap": 5,
-          "name": "Midian Saki",
-          "style": "R",
-          "score": 86.5,
-          "components": {
-            "early_pace": 24.0,
-            "time_form": 30.0,
-            "trap_style": -6.0,
-            "grade_edge": 9.4,
-            "recency": 0.0,
-            "consistency": 6.0,
-            "remarks": 1.4,
-            "run_line": 1.1,
-            "trip_change": 0.0,
-            "track_aff": 5.0,
-            "draw_record": 0.0,
-            "near_miss": 0.6,
-            "habit": 0.0,
-            "red_flags": 0.0,
-            "market_whisper": 0.0,
-            "draw_bias": 0.0
-          },
-          "flags": []
-        },
-        {
-          "rank": 2,
           "trap": 1,
           "name": "Boherash Silin",
           "style": "R",
-          "score": 86.0,
+          "score": 89.0,
           "components": {
             "early_pace": 0.0,
             "time_form": 29.2,
@@ -102,10 +76,41 @@
             "habit": 0.0,
             "red_flags": 0.0,
             "market_whisper": 0.0,
-            "draw_bias": 0.0
+            "draw_bias": 0.0,
+            "chaos": 3.0
           },
           "flags": [
-            "poor record from in draws"
+            "poor record from in draws",
+            "closer \u2014 a messy bend plays to him"
+          ]
+        },
+        {
+          "rank": 2,
+          "trap": 5,
+          "name": "Midian Saki",
+          "style": "R",
+          "score": 83.5,
+          "components": {
+            "early_pace": 24.0,
+            "time_form": 30.0,
+            "trap_style": -6.0,
+            "grade_edge": 9.4,
+            "recency": 0.0,
+            "consistency": 6.0,
+            "remarks": 1.4,
+            "run_line": 1.1,
+            "trip_change": 0.0,
+            "track_aff": 5.0,
+            "draw_record": 0.0,
+            "near_miss": 0.6,
+            "habit": 0.0,
+            "red_flags": 0.0,
+            "market_whisper": 0.0,
+            "draw_bias": 0.0,
+            "chaos": -3.0
+          },
+          "flags": [
+            "needs the break from out there \u2014 one slow step and it's over"
           ]
         },
         {
@@ -113,7 +118,7 @@
           "trap": 4,
           "name": "Canadian Coghlan",
           "style": "R",
-          "score": 72.8,
+          "score": 69.8,
           "components": {
             "early_pace": 30.0,
             "time_form": 18.7,
@@ -130,9 +135,12 @@
             "habit": 0.0,
             "red_flags": 0.0,
             "market_whisper": 0.0,
-            "draw_bias": 0.0
+            "draw_bias": 0.0,
+            "chaos": -3.0
           },
-          "flags": []
+          "flags": [
+            "needs the break from out there \u2014 one slow step and it's over"
+          ]
         },
         {
           "rank": 4,
@@ -156,7 +164,8 @@
             "habit": 0.0,
             "red_flags": 0.0,
             "market_whisper": 0.0,
-            "draw_bias": 0.0
+            "draw_bias": 0.0,
+            "chaos": 0.0
           },
           "flags": [
             "dropping through decline, not excuses",
@@ -168,7 +177,7 @@
           "trap": 3,
           "name": "Rustys Prince",
           "style": "R",
-          "score": 57.6,
+          "score": 60.6,
           "components": {
             "early_pace": 6.0,
             "time_form": 18.0,
@@ -185,16 +194,19 @@
             "habit": 0.0,
             "red_flags": 0.0,
             "market_whisper": 0.0,
-            "draw_bias": 0.0
+            "draw_bias": 0.0,
+            "chaos": 3.0
           },
-          "flags": []
+          "flags": [
+            "closer \u2014 a messy bend plays to him"
+          ]
         },
         {
           "rank": 6,
           "trap": 6,
           "name": "Lahana Dash",
           "style": "M",
-          "score": 47.0,
+          "score": 50.0,
           "components": {
             "early_pace": 12.0,
             "time_form": 5.2,
@@ -211,10 +223,12 @@
             "habit": 0.0,
             "red_flags": 0.0,
             "market_whisper": 0.0,
-            "draw_bias": 0.0
+            "draw_bias": 0.0,
+            "chaos": 3.0
           },
           "flags": [
-            "near-misser \u2014 a better break wins"
+            "near-misser \u2014 a better break wins",
+            "closer \u2014 a messy bend plays to him"
           ]
         }
       ]

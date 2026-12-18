@@ -11,5 +11,11 @@ Before doing ANY work in this directory:
    LESSONS.md, and commit with the lesson in the message.
 4. Log results against the ORIGINAL prediction before changing the
    scorer. Never let a method change rewrite what was predicted.
-5. Cards are hand-entered from grireland.ie pastes (no API access).
+5. Cards are hand-entered from grireland.ie pastes, or fetched:
+   racecards at /racing/upcoming-race-cards/upcoming-race-card-summary/
+   view-race-form/?Track={CODE}&Date={DD-Mon-YYYY}&RaceNumber={n},
+   results at /results/view-results/?track={CODE}&date={DD-Mon-YYYY}.
    Distances in yards, grades A1–A9/S, times use 0.07s per length.
+6. RESERVES: re-check final runners before the off. A trap whose dog
+   changed is unscored — a reserve finished 2nd at 2/1 in the first
+   race ever logged (Cork R6, 03-Jul-2026).
