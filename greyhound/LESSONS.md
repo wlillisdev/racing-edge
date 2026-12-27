@@ -102,6 +102,49 @@ components do.
 
 ---
 
+## 2026-12-27 — the harvest and the first real backtest (1,270 races)
+
+**The data machine:** GRI results pages are complete form lines, so
+`harvest.py` rebuilt the form book — 21,068 runs, 378 meetings, 16
+tracks, Oct–Dec 2026. Draw bias answered with data, per track:
+Cork 525 is an INSIDE track (T1+T2 win 45% over 179 races, middle 26%);
+Shelbourne inside 44%; Thurles wide 41%; Waterford middle 44%; Tralee
+neutral. 23 track+distance bias tables seeded into the engine.
+
+**The backtest (`replay.py`, from 2026-11-10, 1pt at SP, no future
+leakage, pace from comments only since results pages carry no splits):**
+
+| | races | strike | ROI |
+|---|---|---|---|
+| engine pick | 1,270 | 23.9% | −27.0% |
+| favourite | 1,270 | 33.3% | −22.1% |
+| 70–79 band | 528 | 25.2% | −15.9% |
+| HIGH confidence | 526 | 27.4% | −26.6% |
+
+**Lesson 11 — the placeholder weights lose to the favourite.** The
+uncalibrated engine does NOT beat the market. Nothing should be staked
+on raw scores. This is not a failed system — it is the baseline the
+calibration was always going to need, measured honestly.
+
+**What IS working:** score bands rank correctly (80+/70–79 strike ≈ 25%
+vs 50–59 at 4%), confidence grades rank correctly (HIGH 27.4% > MEDIUM
+22.5% > LOW 20.3%), and the 70–79 band is the least-bad cell — the same
+band the horse system found. The components carry signal; the hand-set
+weights waste it.
+
+**Caveat in the engine's favour:** replay has no sectionals (results
+pages omit STm), so early pace — the single biggest variable — replays
+from comments alone. Live scoring with card splits has information this
+backtest lacks.
+
+**Next, in order:** (1) fit component weights on the replay data
+(train on Nov, test on Dec — never report the training fit);
+(2) re-run replay with fitted weights; (3) only then consider the
+nightly live pipeline and the app page. The app ships when the replay
+ROI says the method deserves one.
+
+---
+
 ## 2026-07-03 — teaching session (pre-results), source: the owner
 
 The human patterns encoded this session, in his words paraphrased:

@@ -50,7 +50,7 @@
       "selection": {
         "trap": 1,
         "name": "Boherash Silin",
-        "score": 89.0,
+        "score": 90.9,
         "confidence": "LOW"
       },
       "runners": [
@@ -59,7 +59,7 @@
           "trap": 1,
           "name": "Boherash Silin",
           "style": "R",
-          "score": 89.0,
+          "score": 90.9,
           "components": {
             "early_pace": 0.0,
             "time_form": 29.2,
@@ -76,7 +76,7 @@
             "habit": 0.0,
             "red_flags": 0.0,
             "market_whisper": 0.0,
-            "draw_bias": 0.0,
+            "draw_bias": 1.9,
             "chaos": 3.0
           },
           "flags": [
@@ -89,7 +89,7 @@
           "trap": 5,
           "name": "Midian Saki",
           "style": "R",
-          "score": 83.5,
+          "score": 82.9,
           "components": {
             "early_pace": 24.0,
             "time_form": 30.0,
@@ -106,7 +106,7 @@
             "habit": 0.0,
             "red_flags": 0.0,
             "market_whisper": 0.0,
-            "draw_bias": 0.0,
+            "draw_bias": -0.6,
             "chaos": -3.0
           },
           "flags": [
@@ -118,7 +118,7 @@
           "trap": 4,
           "name": "Canadian Coghlan",
           "style": "R",
-          "score": 69.8,
+          "score": 69.0,
           "components": {
             "early_pace": 30.0,
             "time_form": 18.7,
@@ -135,7 +135,7 @@
             "habit": 0.0,
             "red_flags": 0.0,
             "market_whisper": 0.0,
-            "draw_bias": 0.0,
+            "draw_bias": -0.8,
             "chaos": -3.0
           },
           "flags": [
@@ -147,7 +147,7 @@
           "trap": 2,
           "name": "Zan",
           "style": "R",
-          "score": 65.7,
+          "score": 67.2,
           "components": {
             "early_pace": 24.0,
             "time_form": 19.5,
@@ -164,7 +164,7 @@
             "habit": 0.0,
             "red_flags": 0.0,
             "market_whisper": 0.0,
-            "draw_bias": 0.0,
+            "draw_bias": 1.5,
             "chaos": 0.0
           },
           "flags": [
@@ -177,7 +177,7 @@
           "trap": 3,
           "name": "Rustys Prince",
           "style": "R",
-          "score": 60.6,
+          "score": 59.1,
           "components": {
             "early_pace": 6.0,
             "time_form": 18.0,
@@ -194,7 +194,7 @@
             "habit": 0.0,
             "red_flags": 0.0,
             "market_whisper": 0.0,
-            "draw_bias": 0.0,
+            "draw_bias": -1.5,
             "chaos": 3.0
           },
           "flags": [
@@ -206,7 +206,7 @@
           "trap": 6,
           "name": "Lahana Dash",
           "style": "M",
-          "score": 50.0,
+          "score": 49.5,
           "components": {
             "early_pace": 12.0,
             "time_form": 5.2,
@@ -223,7 +223,7 @@
             "habit": 0.0,
             "red_flags": 0.0,
             "market_whisper": 0.0,
-            "draw_bias": 0.0,
+            "draw_bias": -0.5,
             "chaos": 3.0
           },
           "flags": [
