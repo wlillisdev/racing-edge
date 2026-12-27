@@ -1,0 +1,189 @@
+{
+ "batch": "008",
+ "races": [
+  {
+   "course": "Hereford",
+   "day": "2026-11-25",
+   "race_id": "OV008-01",
+   "runners": {
+    "H01": "Doctor Midas",
+    "H02": "Edgewell",
+    "H03": "Minella Blueway",
+    "H04": "My Bobby's Lass",
+    "H05": "Law Of Supply"
+   },
+   "time": "14:37"
+  },
+  {
+   "course": "Leicester",
+   "day": "2026-12-09",
+   "race_id": "OV008-02",
+   "runners": {
+    "H01": "Bossofthebus",
+    "H02": "Al Mootamarid",
+    "H03": "Nobody Told Me",
+    "H04": "Walk The Plank",
+    "H05": "Elusive Pb"
+   },
+   "time": "14:15"
+  },
+  {
+   "course": "Lingfield",
+   "day": "2026-11-26",
+   "race_id": "OV008-03",
+   "runners": {
+    "H01": "Galactique",
+    "H02": "Rip Wheeler",
+    "H03": "Longmoor",
+    "H04": "Rock On Cowboy",
+    "H05": "Ventara",
+    "H06": "Marhaba Prince",
+    "H07": "Moon Monarch"
+   },
+   "time": "15:32"
+  },
+  {
+   "course": "Taunton",
+   "day": "2026-12-10",
+   "race_id": "OV008-04",
+   "runners": {
+    "H01": "Hera D'inor",
+    "H02": "Mighty Mouse",
+    "H03": "Catch Your Dreams",
+    "H04": "Poppy's Mist"
+   },
+   "time": "12:35"
+  },
+  {
+   "course": "Exeter",
+   "day": "2026-11-22",
+   "race_id": "OV008-05",
+   "runners": {
+    "H01": "Another Folly",
+    "H02": "Koukeo",
+    "H03": "Start Again",
+    "H04": "It's A Breeze",
+    "H05": "He Knows Better",
+    "H06": "Bonza Boy",
+    "H07": "Fight My Fire",
+    "H08": "Kel Du Large"
+   },
+   "time": "14:37"
+  },
+  {
+   "course": "Plumpton",
+   "day": "2026-12-14",
+   "race_id": "OV008-06",
+   "runners": {
+    "H01": "Nicomede",
+    "H02": "Vale Magic",
+    "H03": "Marnier",
+    "H04": "An Slanaitheoir",
+    "H05": "Quaviste",
+    "H06": "Master Roque",
+    "H07": "Monrocco Moonlight",
+    "H08": "Hello Max",
+    "H09": "Champ Kabai",
+    "H10": "Soldier Poet"
+   },
+   "time": "12:30"
+  },
+  {
+   "course": "Catterick",
+   "day": "2026-12-02",
+   "race_id": "OV008-07",
+   "runners": {
+    "H01": "Made U Blush",
+    "H02": "Jolie Coeur Allen",
+    "H03": "Roarin' Success",
+    "H04": "Miss Maverick",
+    "H05": "Our Peggy"
+   },
+   "time": "13:20"
+  },
+  {
+   "course": "Exeter",
+   "day": "2026-11-22",
+   "race_id": "OV008-08",
+   "runners": {
+    "H01": "Torrent",
+    "H02": "Silver Hill",
+    "H03": "Champagne Chic",
+    "H04": "Rickety Bridge",
+    "H05": "Solar System"
+   },
+   "time": "13:37"
+  },
+  {
+   "course": "Huntingdon",
+   "day": "2026-11-23",
+   "race_id": "OV008-09",
+   "runners": {
+    "H01": "Granny Hawkins",
+    "H02": "Inside Man",
+    "H03": "Black Hawk Eagle",
+    "H04": "Yes Indeed",
+    "H05": "Jamada",
+    "H06": "Homme D'Un Soir",
+    "H07": "Sweeper System"
+   },
+   "time": "14:18"
+  },
+  {
+   "course": "Doncaster",
+   "day": "2026-11-28",
+   "race_id": "OV008-10",
+   "runners": {
+    "H01": "Palamon",
+    "H02": "Nazare",
+    "H03": "Fairlawn Skipper",
+    "H04": "Nardaran"
+   },
+   "time": "12:43"
+  },
+  {
+   "course": "Sedgefield",
+   "day": "2026-12-01",
+   "race_id": "OV008-11",
+   "runners": {
+    "H01": "Yashin",
+    "H02": "Mhordart",
+    "H03": "Doagh",
+    "H04": "Carthusian",
+    "H05": "Elated"
+   },
+   "time": "12:30"
+  },
+  {
+   "course": "Plumpton",
+   "day": "2026-11-30",
+   "race_id": "OV008-12",
+   "runners": {
+    "H01": "Birdman Bob",
+    "H02": "Painted Wolf",
+    "H03": "Thankyouandplease",
+    "H04": "Alright Dai",
+    "H05": "Purple Owl",
+    "H06": "Onewayortother",
+    "H07": "Sea Thrift"
+   },
+   "time": "12:45"
+  },
+  {
+   "course": "Plumpton",
+   "day": "2026-11-30",
+   "race_id": "OV008-13",
+   "runners": {
+    "H01": "Walk In The West",
+    "H02": "Sanitiser",
+    "H03": "Our Amigo",
+    "H04": "Reteti",
+    "H05": "Away For The Night",
+    "H06": "Superstylin",
+    "H07": "Martin's Denuo"
+   },
+   "time": "14:50"
+  }
+ ],
+ "seed": 20261242
+}

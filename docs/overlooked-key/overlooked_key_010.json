@@ -1,0 +1,149 @@
+{
+ "batch": "010",
+ "races": [
+  {
+   "course": "Wetherby",
+   "day": "2026-12-05",
+   "race_id": "OV010-01",
+   "runners": {
+    "H01": "Moon Phases",
+    "H02": "The Big Breac",
+    "H03": "Jeteye",
+    "H04": "Slaney Opera",
+    "H05": "Jehol De Thaix"
+   },
+   "time": "14:35"
+  },
+  {
+   "course": "Leicester",
+   "day": "2026-12-09",
+   "race_id": "OV010-02",
+   "runners": {
+    "H01": "Mariole",
+    "H02": "Berry Edge",
+    "H03": "Gordon Grey",
+    "H04": "Caelan"
+   },
+   "time": "12:42"
+  },
+  {
+   "course": "Huntingdon",
+   "day": "2026-12-21",
+   "race_id": "OV010-03",
+   "runners": {
+    "H01": "Mixedwave",
+    "H02": "Rip Wheeler",
+    "H03": "Law Of Supply",
+    "H04": "Midweek Voices",
+    "H05": "Hot To Go",
+    "H06": "Petty Cash",
+    "H07": "Kalhandrion"
+   },
+   "time": "13:50"
+  },
+  {
+   "course": "Huntingdon",
+   "day": "2026-12-21",
+   "race_id": "OV010-04",
+   "runners": {
+    "H01": "Cotton Socks",
+    "H02": "Cayman Dancer",
+    "H03": "Rose Warrior",
+    "H04": "Dark Tide Rising",
+    "H05": "Premier Tenor",
+    "H06": "Provision",
+    "H07": "Sears Crossing"
+   },
+   "time": "14:20"
+  },
+  {
+   "course": "Wincanton",
+   "day": "2026-12-13",
+   "race_id": "OV010-05",
+   "runners": {
+    "H01": "Unflappable",
+    "H02": "The Green Mile",
+    "H03": "Lilly Lux",
+    "H04": "Criminal",
+    "H05": "Jubilee Jack",
+    "H06": "Crock's Bottom",
+    "H07": "Sienna Earth",
+    "H08": "Island Getaway",
+    "H09": "Posh Dude",
+    "H10": "Royal Approval",
+    "H11": "Just Jaffa",
+    "H12": "Mister Forb",
+    "H13": "Graceful Glance"
+   },
+   "time": "13:18"
+  },
+  {
+   "course": "Wincanton",
+   "day": "2026-12-03",
+   "race_id": "OV010-06",
+   "runners": {
+    "H01": "Ellerton",
+    "H02": "Western Soldier",
+    "H03": "Thankyouandplease",
+    "H04": "Snatch A Glance"
+   },
+   "time": "13:07"
+  },
+  {
+   "course": "Sedgefield",
+   "day": "2026-12-22",
+   "race_id": "OV010-07",
+   "runners": {
+    "H01": "Doctor Blue",
+    "H02": "Away For The Night",
+    "H03": "Rock Dj",
+    "H04": "Nevershedatear",
+    "H05": "Lewisham Grove"
+   },
+   "time": "13:15"
+  },
+  {
+   "course": "Exeter",
+   "day": "2026-12-17",
+   "race_id": "OV010-08",
+   "runners": {
+    "H01": "La Trinite",
+    "H02": "Livingonaprayer",
+    "H03": "Made U Blush",
+    "H04": "Queens Venture"
+   },
+   "time": "15:15"
+  },
+  {
+   "course": "Huntingdon",
+   "day": "2026-12-21",
+   "race_id": "OV010-09",
+   "runners": {
+    "H01": "Destinee's Child",
+    "H02": "Leslie's Pride",
+    "H03": "Saq Of Gold",
+    "H04": "Annies Pass",
+    "H05": "Miss Moffett",
+    "H06": "Poppy's Mist"
+   },
+   "time": "13:20"
+  },
+  {
+   "course": "Doncaster",
+   "day": "2026-12-11",
+   "race_id": "OV010-10",
+   "runners": {
+    "H01": "Norah's Legacy",
+    "H02": "Luckie Devil",
+    "H03": "Gone Country",
+    "H04": "Moi Mon Vieux",
+    "H05": "Popalot",
+    "H06": "Drumlee Orders",
+    "H07": "Bouboule",
+    "H08": "Shadow Chaser"
+   },
+   "time": "12:15"
+  }
+ ],
+ "seed": 20261244
+}

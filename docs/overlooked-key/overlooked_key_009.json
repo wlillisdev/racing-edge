@@ -1,0 +1,160 @@
+{
+ "batch": "009",
+ "races": [
+  {
+   "course": "Doncaster",
+   "day": "2026-12-11",
+   "race_id": "OV009-01",
+   "runners": {
+    "H01": "Torrent",
+    "H02": "Admiral Stewart",
+    "H03": "Shabalko D'herm",
+    "H04": "Gasmani",
+    "H05": "Firm But Fair",
+    "H06": "Breezethroughlife"
+   },
+   "time": "12:50"
+  },
+  {
+   "course": "Doncaster",
+   "day": "2026-12-11",
+   "race_id": "OV009-02",
+   "runners": {
+    "H01": "Kamsinas",
+    "H02": "My Chiquita",
+    "H03": "North Of Richmond",
+    "H04": "Smokeringinthedark",
+    "H05": "Cuban Court",
+    "H06": "Cavalier Du Luy",
+    "H07": "Hillberry Hill"
+   },
+   "time": "14:00"
+  },
+  {
+   "course": "Wincanton",
+   "day": "2026-12-03",
+   "race_id": "OV009-03",
+   "runners": {
+    "H01": "Secret Sniper",
+    "H02": "Maasai Mara",
+    "H03": "Woodstock City",
+    "H04": "Religous Cross"
+   },
+   "time": "14:17"
+  },
+  {
+   "course": "Newbury",
+   "day": "2026-12-16",
+   "race_id": "OV009-04",
+   "runners": {
+    "H01": "Moulins Rouge",
+    "H02": "Clonagoose",
+    "H03": "Supreme Ryder",
+    "H04": "Ballyboy Prince",
+    "H05": "Stars Aligning",
+    "H06": "The Walk",
+    "H07": "Eastern Rock",
+    "H08": "Francisco Alvares"
+   },
+   "time": "13:35"
+  },
+  {
+   "course": "Doncaster",
+   "day": "2026-12-11",
+   "race_id": "OV009-05",
+   "runners": {
+    "H01": "Supreme George",
+    "H02": "Touquet",
+    "H03": "Killycarn",
+    "H04": "Yes Indeed",
+    "H05": "Granny Hawkins",
+    "H06": "Midnight View"
+   },
+   "time": "13:25"
+  },
+  {
+   "course": "Cheltenham",
+   "day": "2026-12-12",
+   "race_id": "OV009-06",
+   "runners": {
+    "H01": "Call Me Legend",
+    "H02": "Tormund Giantsbane",
+    "H03": "Champagne Chic",
+    "H04": "Go To War",
+    "H05": "Bill Joyce",
+    "H06": "Quebecois",
+    "H07": "Etna Bianco"
+   },
+   "time": "12:40"
+  },
+  {
+   "course": "Haydock",
+   "day": "2026-12-19",
+   "race_id": "OV009-07",
+   "runners": {
+    "H01": "Highbourne Karisma",
+    "H02": "Boombox",
+    "H03": "Lune Brillante",
+    "H04": "Mysti Meadow",
+    "H05": "Perfect Package",
+    "H06": "Switch From Diesel"
+   },
+   "time": "14:00"
+  },
+  {
+   "course": "Catterick",
+   "day": "2026-12-02",
+   "race_id": "OV009-08",
+   "runners": {
+    "H01": "Start Again",
+    "H02": "Applejack Poet",
+    "H03": "Myrighthandman",
+    "H04": "Ade Boy"
+   },
+   "time": "14:50"
+  },
+  {
+   "course": "Sedgefield",
+   "day": "2026-12-22",
+   "race_id": "OV009-09",
+   "runners": {
+    "H01": "Doagh",
+    "H02": "Myluckymaker",
+    "H03": "Mhordart",
+    "H04": "Mysterland",
+    "H05": "Midday Rendezvous"
+   },
+   "time": "12:15"
+  },
+  {
+   "course": "Exeter",
+   "day": "2026-12-17",
+   "race_id": "OV009-10",
+   "runners": {
+    "H01": "Electric Gambler",
+    "H02": "Hotissimo",
+    "H03": "Mathoura",
+    "H04": "Stepanov",
+    "H05": "Diligo",
+    "H06": "Mick The Hat",
+    "H07": "Kiss For An Angel",
+    "H08": "Royal Castle"
+   },
+   "time": "13:45"
+  },
+  {
+   "course": "Doncaster",
+   "day": "2026-12-11",
+   "race_id": "OV009-11",
+   "runners": {
+    "H01": "Ez Tiger",
+    "H02": "Rewired",
+    "H03": "Nobody Told Me",
+    "H04": "Aeroplane Blonde",
+    "H05": "Belaya River"
+   },
+   "time": "14:35"
+  }
+ ],
+ "seed": 20261243
+}

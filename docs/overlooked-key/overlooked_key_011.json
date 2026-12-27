@@ -1,0 +1,35 @@
+{
+ "batch": "011",
+ "races": [
+  {
+   "course": "Taunton",
+   "day": "2026-12-10",
+   "race_id": "OV011-01",
+   "runners": {
+    "H01": "Lightning Flash",
+    "H02": "Ellerton",
+    "H03": "Bandjo",
+    "H04": "Arms Park",
+    "H05": "Martin's Denuo",
+    "H06": "Fidendum",
+    "H07": "Dakota Star"
+   },
+   "time": "14:05"
+  },
+  {
+   "course": "Fakenham",
+   "day": "2026-12-20",
+   "race_id": "OV011-02",
+   "runners": {
+    "H01": "Caelan",
+    "H02": "Sense Of Reason",
+    "H03": "Alibey",
+    "H04": "Gordon Grey",
+    "H05": "Hello Sweety",
+    "H06": "Takeit Easy"
+   },
+   "time": "12:15"
+  }
+ ],
+ "seed": 20261245
+}

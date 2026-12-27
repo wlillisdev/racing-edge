@@ -1,0 +1,221 @@
+{
+ "batch": "007",
+ "races": [
+  {
+   "course": "Doncaster",
+   "day": "2026-11-27",
+   "race_id": "OV007-01",
+   "runners": {
+    "H01": "Toothless",
+    "H02": "Il Ridoto",
+    "H03": "Bowmore",
+    "H04": "Cuban Court",
+    "H05": "Jaipaletemps",
+    "H06": "Primoz"
+   },
+   "time": "13:35"
+  },
+  {
+   "course": "Doncaster",
+   "day": "2026-11-28",
+   "race_id": "OV007-02",
+   "runners": {
+    "H01": "Cotton Socks",
+    "H02": "Flash Man",
+    "H03": "Belfrina",
+    "H04": "Liberty Coach",
+    "H05": "Leaumec De Mee"
+   },
+   "time": "13:48"
+  },
+  {
+   "course": "Fairyhouse",
+   "day": "2026-11-29",
+   "race_id": "OV007-03",
+   "runners": {
+    "H01": "Come Walk With Me",
+    "H02": "Bowensonfire",
+    "H03": "Kazansky",
+    "H04": "Love Me Tender",
+    "H05": "Matin Midi Et Soir",
+    "H06": "Shadow Paddy",
+    "H07": "King Alexander",
+    "H08": "Pat's Legacy",
+    "H09": "Ballyfad"
+   },
+   "time": "14:00"
+  },
+  {
+   "course": "Kempton",
+   "day": "2026-11-23",
+   "race_id": "OV007-04",
+   "runners": {
+    "H01": "Not At That Price",
+    "H02": "Graffiti",
+    "H03": "Royal Approval",
+    "H04": "Gallivanted",
+    "H05": "Dambuster",
+    "H06": "A Good Yomp",
+    "H07": "Woodstock City",
+    "H08": "Savant Du Mesnil",
+    "H09": "Gordon Grey"
+   },
+   "time": "15:40"
+  },
+  {
+   "course": "Fairyhouse",
+   "day": "2026-11-29",
+   "race_id": "OV007-05",
+   "runners": {
+    "H01": "Magnifico Conti",
+    "H02": "Bud Fox",
+    "H03": "Skerry Hill",
+    "H04": "Lirakali",
+    "H05": "Switch From Diesel",
+    "H06": "Mr Hollywood"
+   },
+   "time": "13:30"
+  },
+  {
+   "course": "Wetherby",
+   "day": "2026-11-25",
+   "race_id": "OV007-06",
+   "runners": {
+    "H01": "Trac",
+    "H02": "Dearkeithandkaty",
+    "H03": "Redeeming Love",
+    "H04": "Daly Boy",
+    "H05": "Rockinastorm",
+    "H06": "Slaney Opera",
+    "H07": "Ski Lodge",
+    "H08": "Jeteye",
+    "H09": "In The Age",
+    "H10": "One More Stroke"
+   },
+   "time": "13:16"
+  },
+  {
+   "course": "Southwell",
+   "day": "2026-11-24",
+   "race_id": "OV007-07",
+   "runners": {
+    "H01": "Delusionofgrandeur",
+    "H02": "Dressforsuccess",
+    "H03": "Imperial Sea",
+    "H04": "Popton Point",
+    "H05": "Ballyboy Prince",
+    "H06": "Beau De Maine",
+    "H07": "Lady Tara",
+    "H08": "Uda Man Dan",
+    "H09": "Shah",
+    "H10": "Who's The Goat",
+    "H11": "Grandorado",
+    "H12": "Tandy's Bridge"
+   },
+   "time": "12:56"
+  },
+  {
+   "course": "Doncaster",
+   "day": "2026-11-27",
+   "race_id": "OV007-08",
+   "runners": {
+    "H01": "Snapaudaciaheros",
+    "H02": "Bannister",
+    "H03": "Eyeeye",
+    "H04": "Thesoldiersminit",
+    "H05": "Dusky Days",
+    "H06": "Anxious Moments",
+    "H07": "Bouboule",
+    "H08": "Klapton Boy"
+   },
+   "time": "14:45"
+  },
+  {
+   "course": "Huntingdon",
+   "day": "2026-12-06",
+   "race_id": "OV007-09",
+   "runners": {
+    "H01": "Saint Segal",
+    "H02": "JPR One",
+    "H03": "Steel Ally",
+    "H04": "Be Aware",
+    "H05": "Blueking D'oroux",
+    "H06": "Lulamba"
+   },
+   "time": "15:00"
+  },
+  {
+   "course": "Doncaster",
+   "day": "2026-12-11",
+   "race_id": "OV007-10",
+   "runners": {
+    "H01": "Frisky Whiskey",
+    "H02": "Crystal Spring",
+    "H03": "Sevarana",
+    "H04": "Annie Nail",
+    "H05": "Man Maid",
+    "H06": "Laysoft",
+    "H07": "Jax Belle",
+    "H08": "Asa",
+    "H09": "Keep On Cobbling"
+   },
+   "time": "15:10"
+  },
+  {
+   "course": "Fontwell",
+   "day": "2026-12-08",
+   "race_id": "OV007-11",
+   "runners": {
+    "H01": "Yo Soy",
+    "H02": "Accelereight",
+    "H03": "Electrical",
+    "H04": "Gypsy Beat",
+    "H05": "Kiss For An Angel",
+    "H06": "Adix"
+   },
+   "time": "13:15"
+  },
+  {
+   "course": "Taunton",
+   "day": "2026-12-10",
+   "race_id": "OV007-12",
+   "runners": {
+    "H01": "Thunderous Sea",
+    "H02": "Gaelic Storm",
+    "H03": "West Hill Rosie",
+    "H04": "Finisk Wings",
+    "H05": "Great Dance",
+    "H06": "Mighty Mass",
+    "H07": "Orchard"
+   },
+   "time": "13:05"
+  },
+  {
+   "course": "Lingfield",
+   "day": "2026-11-26",
+   "race_id": "OV007-13",
+   "runners": {
+    "H01": "Kasino Des Mottes",
+    "H02": "Fortune Timmy",
+    "H03": "Laughing John",
+    "H04": "Royal Way",
+    "H05": "Blue Carpet",
+    "H06": "General Briar"
+   },
+   "time": "14:22"
+  },
+  {
+   "course": "Catterick",
+   "day": "2026-12-02",
+   "race_id": "OV007-14",
+   "runners": {
+    "H01": "Royal Time",
+    "H02": "Illogical Logic",
+    "H03": "Yes Day",
+    "H04": "In The Trenches"
+   },
+   "time": "13:50"
+  }
+ ],
+ "seed": 20261241
+}
