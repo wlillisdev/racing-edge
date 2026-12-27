@@ -148,11 +148,35 @@ harvest (~5,000 more races) runs next, and sectionals (absent from
 results pages, present on cards and in GRI's racecard PDFs) are the
 engine's missing limb. Refit when both are in.
 
-**Next, in order:** (1) fit component weights on the replay data
-(train on Nov, test on Dec — never report the training fit);
-(2) re-run replay with fitted weights; (3) only then consider the
-nightly live pipeline and the app page. The app ships when the replay
-ROI says the method deserves one.
+**Lesson 13 — the full-year verdict: the engine has real edge, and SP
+eats all of it.** Full 2026 harvest (86,577 runs, 14,710 races). Refit
+on 8,836 races (Mar–Nov) still did not beat the hand-set weights on
+blind December (24.6% vs 25.2%) — the linear reweighting has hit its
+ceiling, hand-set weights stand for good until sectionals arrive.
+The decisive numbers, consistent in-sample AND blind:
+
+- Irish greyhound SP overround averages **145%** (median 138%). Random
+  SP betting loses ~30%; even the favourite loses 22–28%.
+- The engine's wide-margin picks (margin ≥ 10, the HIGH band) lose only
+  14–17% at SP in both periods — roughly **15 points of real skill**
+  over the market's tax, the same band both in-sample and blind.
+- Nothing is flat-stake profitable at SP, and no slice (price band,
+  market agreement, margin) changes that. This is the SP tax, not a
+  broken method.
+
+**Consequence:** the system's edge is real but only cashable at fair
+prices — exchange (Betfair SP ≈ 100% book) or early prices. A HIGH-band
+pick losing 15% under a 40% tax prices out to roughly +10–15% at a fair
+book. Next data need: BSP or exchange prices for Irish greyhound races
+to confirm; until confirmed, nothing is staked. The confidence grades
+are validated: margin ≥ 10 is the only tier worth anyone's attention.
+
+
+**Next, in order:** (1) find a source for Betfair SP / exchange prices
+on Irish greyhound racing and re-settle the HIGH band at those prices;
+(2) start harvesting GRI racecards nightly (cards carry sectionals that
+results pages lack) so the pace components finally calibrate;
+(3) nightly pipeline + the app page ship only if (1) confirms profit.
 
 ---
 

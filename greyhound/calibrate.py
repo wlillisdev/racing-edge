@@ -15,6 +15,7 @@ with --save (do that only if the test numbers earn it).
 from __future__ import annotations
 
 import json
+import pickle
 import sqlite3
 import sys
 from pathlib import Path
@@ -73,27 +74,34 @@ def collect(conn, replay_from: str):
 
 
 def fit(train, l2=0.01, lr=0.02, iters=1500):
+    """Vectorised conditional logit: pad races to 6 runners, mask absents."""
     k = len(FEATURES)
-    w = np.ones(k)  # start at the hand-set weighting (components as-is)
-    # normalise features for stable descent
-    allX = np.vstack([r["X"] for r in train])
-    mu, sd = allX.mean(0), allX.std(0)
+    n = len(train)
+    X = np.zeros((n, 6, k))
+    mask = np.zeros((n, 6), dtype=bool)
+    y = np.zeros(n, dtype=int)
+    for i, r in enumerate(train):
+        m = len(r["X"])
+        X[i, :m] = r["X"]
+        mask[i, :m] = True
+        y[i] = r["y"]
+    flat = X[mask]
+    mu, sd = flat.mean(0), flat.std(0)
     sd[sd == 0] = 1.0
-    for r in train:
-        r["Xn"] = (r["X"] - mu) / sd
+    Xn = (X - mu) / sd
+    Xn[~mask] = 0.0
+    onehot = np.zeros((n, 6))
+    onehot[np.arange(n), y] = 1.0
     w = np.zeros(k)
-    for it in range(iters):
-        grad = l2 * w
-        for r in train:
-            z = r["Xn"] @ w
-            z -= z.max()
-            p = np.exp(z)
-            p /= p.sum()
-            grad += r["Xn"].T @ p - r["Xn"][r["y"]]
-        w -= lr * grad / len(train)
-    # fold normalisation back into raw-space weights
-    w_raw = w / sd
-    return w, w_raw, mu, sd
+    for _ in range(iters):
+        z = Xn @ w
+        z[~mask] = -1e9
+        z -= z.max(1, keepdims=True)
+        p = np.exp(z)
+        p /= p.sum(1, keepdims=True)
+        grad = np.einsum("nj,njk->k", p - onehot, Xn) / n + l2 * w
+        w -= lr * grad
+    return w, w / sd, mu, sd
 
 
 def evaluate(data, pick_fn, label):
@@ -114,8 +122,14 @@ def main() -> int:
     conn = sqlite3.connect(DB_PATH)
     replay_from = next((a for a in sys.argv[1:] if not a.startswith("--")),
                        "2026-11-10")
-    print(f"collecting replayed races from {replay_from} (this takes a while)...")
-    data = collect(conn, replay_from)
+    cache = Path(__file__).parent / "data" / f"replay_cache_{replay_from}.pkl"
+    if cache.exists():
+        print(f"loading cached replay from {cache.name}")
+        data = pickle.loads(cache.read_bytes())
+    else:
+        print(f"collecting replayed races from {replay_from} (this takes a while)...")
+        data = collect(conn, replay_from)
+        cache.write_bytes(pickle.dumps(data))
     train = [r for r in data if r["date"] < TRAIN_END]
     test = [r for r in data if r["date"] >= TRAIN_END]
     print(f"{len(train)} train races (Nov), {len(test)} test races (Dec)")
