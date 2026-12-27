@@ -1,0 +1,180 @@
+{
+ "batch": "004",
+ "races": [
+  {
+   "course": "Fontwell",
+   "day": "2026-12-08",
+   "race_id": "OV004-01",
+   "runners": {
+    "H01": "Walkinthecotswolds",
+    "H02": "Hillwalk",
+    "H03": "County Champs",
+    "H04": "Lightonthewing",
+    "H05": "Shengai Enki",
+    "H06": "No Rematch",
+    "H07": "Mutley Crew",
+    "H08": "Brave Jen"
+   },
+   "time": "14:17"
+  },
+  {
+   "course": "Musselburgh",
+   "day": "2026-12-07",
+   "race_id": "OV004-02",
+   "runners": {
+    "H01": "Le Coup D'envoi",
+    "H02": "Jentobello",
+    "H03": "Jericoacoara",
+    "H04": "Kientzheim",
+    "H05": "Triple Crown Ted"
+   },
+   "time": "13:45"
+  },
+  {
+   "course": "Kempton",
+   "day": "2026-11-23",
+   "race_id": "OV004-03",
+   "runners": {
+    "H01": "Glynn Brae",
+    "H02": "Tapley",
+    "H03": "El Rio",
+    "H04": "King Califet",
+    "H05": "Fierce Warrior"
+   },
+   "time": "15:05"
+  },
+  {
+   "course": "Newbury",
+   "day": "2026-12-16",
+   "race_id": "OV004-04",
+   "runners": {
+    "H01": "Yellow Car",
+    "H02": "Escort'kheops",
+    "H03": "Reckless Spending",
+    "H04": "Way Out",
+    "H05": "Klimt Madrik",
+    "H06": "Lieutenant Mayne"
+   },
+   "time": "13:00"
+  },
+  {
+   "course": "Huntingdon",
+   "day": "2026-11-23",
+   "race_id": "OV004-05",
+   "runners": {
+    "H01": "Aspull",
+    "H02": "Talladale",
+    "H03": "Double The Dance",
+    "H04": "Trapper John",
+    "H05": "Vinne",
+    "H06": "Donegal",
+    "H07": "Big Win",
+    "H08": "My Mate Aj"
+   },
+   "time": "12:45"
+  },
+  {
+   "course": "Wolverhampton",
+   "day": "2026-12-15",
+   "race_id": "OV004-06",
+   "runners": {
+    "H01": "True Heart",
+    "H02": "Mega Puzzle",
+    "H03": "Amorance",
+    "H04": "Black Magician",
+    "H05": "Mashooga",
+    "H06": "Atina Superiore",
+    "H07": "Holy Roman Star",
+    "H08": "Aintnostoppinusnow"
+   },
+   "time": "17:30"
+  },
+  {
+   "course": "Fontwell",
+   "day": "2026-12-08",
+   "race_id": "OV004-07",
+   "runners": {
+    "H01": "Days Of Joy",
+    "H02": "Gowitdflow",
+    "H03": "Safari",
+    "H04": "Storm Cracker",
+    "H05": "Bansha Blue",
+    "H06": "Winding Lake",
+    "H07": "Sky Blue Ribbon",
+    "H08": "Yeld To Call",
+    "H09": "Blue Eyed Girl",
+    "H10": "Well This Won't Do",
+    "H11": "Lisbane",
+    "H12": "Rosie Mahler"
+   },
+   "time": "13:45"
+  },
+  {
+   "course": "Carlisle",
+   "day": "2026-11-29",
+   "race_id": "OV004-08",
+   "runners": {
+    "H01": "Panhandle Slim",
+    "H02": "Tigga Time",
+    "H03": "Punxsutawney Phil",
+    "H04": "Jolyjump",
+    "H05": "Bel Amigo",
+    "H06": "Lady Phoebe",
+    "H07": "Nitty Gritty",
+    "H08": "Like Minded",
+    "H09": "Aire Spray"
+   },
+   "time": "13:40"
+  },
+  {
+   "course": "Taunton",
+   "day": "2026-12-10",
+   "race_id": "OV004-09",
+   "runners": {
+    "H01": "Future Times",
+    "H02": "Thepassingcyclone",
+    "H03": "Louie The Legend",
+    "H04": "Freddie Fleetfoot",
+    "H05": "Devon Dude",
+    "H06": "Crest of Arms",
+    "H07": "Jerseygeordie",
+    "H08": "Happy Chandler"
+   },
+   "time": "13:35"
+  },
+  {
+   "course": "Cheltenham",
+   "day": "2026-12-12",
+   "race_id": "OV004-10",
+   "runners": {
+    "H01": "Thecompanysergeant",
+    "H02": "Twinjets",
+    "H03": "Sony Bill",
+    "H04": "Martator",
+    "H05": "Vincenzo",
+    "H06": "Meetmebythesea",
+    "H07": "Madara",
+    "H08": "U Cant Be Serious",
+    "H09": "Torneo",
+    "H10": "Matata",
+    "H11": "Issam"
+   },
+   "time": "13:50"
+  },
+  {
+   "course": "Leicester",
+   "day": "2026-12-09",
+   "race_id": "OV004-11",
+   "runners": {
+    "H01": "Ritaan",
+    "H02": "Lady Boujee",
+    "H03": "Getarose",
+    "H04": "Footage Detectives",
+    "H05": "Lady Of The Isles",
+    "H06": "Polkaface"
+   },
+   "time": "14:45"
+  }
+ ],
+ "seed": 20261231
+}

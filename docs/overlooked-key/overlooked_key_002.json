@@ -1,0 +1,161 @@
+{
+ "batch": "002",
+ "races": [
+  {
+   "course": "Wetherby",
+   "day": "2026-12-05",
+   "race_id": "OV002-01",
+   "runners": {
+    "H01": "Dubai Days",
+    "H02": "Uncle Bert",
+    "H03": "Samuel Spade",
+    "H04": "If Not For Dylan",
+    "H05": "Major Fortune"
+   },
+   "time": "13:25"
+  },
+  {
+   "course": "Haydock",
+   "day": "2026-12-19",
+   "race_id": "OV002-02",
+   "runners": {
+    "H01": "Out Of Office",
+    "H02": "Escapeandevade",
+    "H03": "Crest Of Stars",
+    "H04": "Falco Des Pins",
+    "H05": "Billytherealbigred"
+   },
+   "time": "13:25"
+  },
+  {
+   "course": "Haydock",
+   "day": "2026-12-19",
+   "race_id": "OV002-03",
+   "runners": {
+    "H01": "Gee Force Flyer",
+    "H02": "Gentleman Toboot",
+    "H03": "Mossy Fen Road",
+    "H04": "Just Golden",
+    "H05": "Authodidacte",
+    "H06": "Ubatuba"
+   },
+   "time": "12:15"
+  },
+  {
+   "course": "Fairyhouse",
+   "day": "2026-11-29",
+   "race_id": "OV002-04",
+   "runners": {
+    "H01": "Jimmy Du Seuil",
+    "H02": "Maxxum",
+    "H03": "Teahupoo",
+    "H04": "Casheldale Lad",
+    "H05": "Wodhooh"
+   },
+   "time": "14:30"
+  },
+  {
+   "course": "Wincanton",
+   "day": "2026-12-03",
+   "race_id": "OV002-05",
+   "runners": {
+    "H01": "Maxi Mirage",
+    "H02": "Another Classic",
+    "H03": "Briery Bluebelle",
+    "H04": "Roxy Russet",
+    "H05": "Just A Heartbeat"
+   },
+   "time": "12:32"
+  },
+  {
+   "course": "Musselburgh",
+   "day": "2026-12-07",
+   "race_id": "OV002-06",
+   "runners": {
+    "H01": "Curious Mrs Fox",
+    "H02": "Lecanvey Lady",
+    "H03": "Zebra Star",
+    "H04": "Veer",
+    "H05": "Argentum",
+    "H06": "Cheap Sandwiches",
+    "H07": "Captain Ted",
+    "H08": "Junkyard Dog",
+    "H09": "Barrakilla Vage",
+    "H10": "Paragon",
+    "H11": "Rupert The Prince",
+    "H12": "Luna Grace",
+    "H13": "Miss Arabella"
+   },
+   "time": "13:15"
+  },
+  {
+   "course": "Cheltenham",
+   "day": "2026-12-12",
+   "race_id": "OV002-07",
+   "runners": {
+    "H01": "Woodstock Octo",
+    "H02": "Gentle Ocean",
+    "H03": "Lord Byron",
+    "H04": "Hitintheheadlines",
+    "H05": "Lock Stock",
+    "H06": "Finisk Pride"
+   },
+   "time": "15:00"
+  },
+  {
+   "course": "Leicester",
+   "day": "2026-12-09",
+   "race_id": "OV002-08",
+   "runners": {
+    "H01": "Let's Love",
+    "H02": "Sea Coral",
+    "H03": "Faro Island",
+    "H04": "Teeshan",
+    "H05": "Milord D'anjou",
+    "H06": "Theory Of Tides"
+   },
+   "time": "13:12"
+  },
+  {
+   "course": "Wincanton",
+   "day": "2026-12-13",
+   "race_id": "OV002-09",
+   "runners": {
+    "H01": "Watchoutitscookie",
+    "H02": "Colonial Empire",
+    "H03": "Victory Shout",
+    "H04": "Jpr Two",
+    "H05": "Dublinofficecallin"
+   },
+   "time": "15:36"
+  },
+  {
+   "course": "Wincanton",
+   "day": "2026-12-13",
+   "race_id": "OV002-10",
+   "runners": {
+    "H01": "Arctic Blue",
+    "H02": "Handmedownastar",
+    "H03": "Premiere Ligne",
+    "H04": "Posh Chick",
+    "H05": "It's Life",
+    "H06": "Skeeter Rock"
+   },
+   "time": "12:48"
+  },
+  {
+   "course": "Fakenham",
+   "day": "2026-12-20",
+   "race_id": "OV002-11",
+   "runners": {
+    "H01": "Onemorefortheroad",
+    "H02": "No But I Will",
+    "H03": "The Folkes Tiara",
+    "H04": "One Last Glance",
+    "H05": "William Cody"
+   },
+   "time": "14:45"
+  }
+ ],
+ "seed": 20261229
+}

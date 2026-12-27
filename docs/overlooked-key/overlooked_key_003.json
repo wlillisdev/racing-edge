@@ -1,0 +1,171 @@
+{
+ "batch": "003",
+ "races": [
+  {
+   "course": "Wetherby",
+   "day": "2026-12-05",
+   "race_id": "OV003-01",
+   "runners": {
+    "H01": "Ginger Mail",
+    "H02": "Max Of Stars",
+    "H03": "Eternity Rose",
+    "H04": "Turn And Finish",
+    "H05": "Teofimo"
+   },
+   "time": "14:00"
+  },
+  {
+   "course": "Plumpton",
+   "day": "2026-12-14",
+   "race_id": "OV003-02",
+   "runners": {
+    "H01": "Back In Fashion",
+    "H02": "War Officer",
+    "H03": "Meetmebythelake",
+    "H04": "Thats Where Its At",
+    "H05": "Alfred Spero",
+    "H06": "Fine Tuning",
+    "H07": "Dance Again",
+    "H08": "Treasure Born"
+   },
+   "time": "13:30"
+  },
+  {
+   "course": "Huntingdon",
+   "day": "2026-12-06",
+   "race_id": "OV003-03",
+   "runners": {
+    "H01": "Harrys Hope",
+    "H02": "Mahler Moon",
+    "H03": "Fern Hill",
+    "H04": "Mr Mcwhinny",
+    "H05": "Awaythelad",
+    "H06": "Catwalk Girl",
+    "H07": "Zacony Rebel",
+    "H08": "Ignore The Door",
+    "H09": "Two To Tango",
+    "H10": "Dangerous Touch"
+   },
+   "time": "13:48"
+  },
+  {
+   "course": "Ffos Las",
+   "day": "2026-11-29",
+   "race_id": "OV003-04",
+   "runners": {
+    "H01": "Sea Warrior",
+    "H02": "In Limbo",
+    "H03": "Loustic Du Chatel",
+    "H04": "Desertmore News",
+    "H05": "Prophesea",
+    "H06": "Looping D'arc",
+    "H07": "Marlacoo",
+    "H08": "Catch On Me"
+   },
+   "time": "14:20"
+  },
+  {
+   "course": "Cheltenham",
+   "day": "2026-12-12",
+   "race_id": "OV003-05",
+   "runners": {
+    "H01": "Highland Crystal",
+    "H02": "Charisma Cat",
+    "H03": "Hornica",
+    "H04": "Siog Geal",
+    "H05": "Manganese",
+    "H06": "Rialannah",
+    "H07": "Take No Chances",
+    "H08": "Springs A Girl",
+    "H09": "Queenie St Clair",
+    "H10": "Railway Bell",
+    "H11": "Analiese"
+   },
+   "time": "15:35"
+  },
+  {
+   "course": "Newbury",
+   "day": "2026-12-16",
+   "race_id": "OV003-06",
+   "runners": {
+    "H01": "Tour Ovalie",
+    "H02": "Teddy Blue",
+    "H03": "Stencil",
+    "H04": "David's Well",
+    "H05": "Javert Allen"
+   },
+   "time": "14:10"
+  },
+  {
+   "course": "Musselburgh",
+   "day": "2026-11-27",
+   "race_id": "OV003-07",
+   "runners": {
+    "H01": "Ask A Sainte",
+    "H02": "Laristote",
+    "H03": "Masterfield",
+    "H04": "Magnolia",
+    "H05": "Scriabin"
+   },
+   "time": "14:00"
+  },
+  {
+   "course": "Huntingdon",
+   "day": "2026-12-06",
+   "race_id": "OV003-08",
+   "runners": {
+    "H01": "Egor Flight",
+    "H02": "Red Acres Max",
+    "H03": "The Mad Poet",
+    "H04": "Mister Realistic",
+    "H05": "Coconut Man",
+    "H06": "Moments Away",
+    "H07": "Stagge Hyll",
+    "H08": "Arc Zoosve",
+    "H09": "Potters Angeltiers"
+   },
+   "time": "12:45"
+  },
+  {
+   "course": "Ascot",
+   "day": "2026-12-18",
+   "race_id": "OV003-09",
+   "runners": {
+    "H01": "The Gray Ghost",
+    "H02": "Cinquenta",
+    "H03": "Fountains Blenhein",
+    "H04": "Cheesy Icon"
+   },
+   "time": "13:45"
+  },
+  {
+   "course": "Cheltenham",
+   "day": "2026-12-12",
+   "race_id": "OV003-10",
+   "runners": {
+    "H01": "Calico",
+    "H02": "Sans Bruit",
+    "H03": "Matterhorn",
+    "H04": "We're Red And Blue",
+    "H05": "Jet Of Dreams"
+   },
+   "time": "14:25"
+  },
+  {
+   "course": "Taunton",
+   "day": "2026-12-10",
+   "race_id": "OV003-11",
+   "runners": {
+    "H01": "Ashpriors",
+    "H02": "Reel Orange",
+    "H03": "Leave Her To Me",
+    "H04": "Freddiemissmolli",
+    "H05": "Barafundle Bay",
+    "H06": "Rhythm Of Life",
+    "H07": "Yanka Blue"
+   },
+   "time": "15:05"
+  }
+ ],
+ "seed": 20261230
+}

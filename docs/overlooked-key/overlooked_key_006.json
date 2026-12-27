@@ -1,0 +1,154 @@
+{
+ "batch": "006",
+ "races": [
+  {
+   "course": "Lingfield",
+   "day": "2026-11-24",
+   "race_id": "OV006-01",
+   "runners": {
+    "H01": "Champion Lawman",
+    "H02": "Rowlf",
+    "H03": "Secret Squirrel",
+    "H04": "Surrey King",
+    "H05": "Liam Mera Kai",
+    "H06": "Trustintimes",
+    "H07": "Sergei Breeze",
+    "H08": "Shangri La"
+   },
+   "time": "13:38"
+  },
+  {
+   "course": "Doncaster",
+   "day": "2026-11-28",
+   "race_id": "OV006-02",
+   "runners": {
+    "H01": "Copshill Lad",
+    "H02": "Getaway Vic",
+    "H03": "Mumford's Magic",
+    "H04": "I Am The Moon",
+    "H05": "Camarrate"
+   },
+   "time": "14:28"
+  },
+  {
+   "course": "Huntingdon",
+   "day": "2026-12-06",
+   "race_id": "OV006-03",
+   "runners": {
+    "H01": "Cosmic Cracker",
+    "H02": "Newbridge",
+    "H03": "Seedling",
+    "H04": "Stroke Of An Angel",
+    "H05": "Wise Maiden",
+    "H06": "Nova Foresta",
+    "H07": "Soleretta",
+    "H08": "Youlooklikeyourmum",
+    "H09": "Gypsy Sky",
+    "H10": "Orderandout"
+   },
+   "time": "15:30"
+  },
+  {
+   "course": "Taunton",
+   "day": "2026-11-26",
+   "race_id": "OV006-04",
+   "runners": {
+    "H01": "Tashan",
+    "H02": "Calvino",
+    "H03": "D'jo Dela Barriere",
+    "H04": "Lord Cauvelliere"
+   },
+   "time": "14:40"
+  },
+  {
+   "course": "Fontwell",
+   "day": "2026-12-08",
+   "race_id": "OV006-05",
+   "runners": {
+    "H01": "My Boy Christy",
+    "H02": "Atlantic Power",
+    "H03": "Tom Taggle",
+    "H04": "Hello Fortune",
+    "H05": "Storming Nelson",
+    "H06": "My Own Lovely Lee",
+    "H07": "Good For You"
+   },
+   "time": "14:52"
+  },
+  {
+   "course": "Newcastle",
+   "day": "2026-11-28",
+   "race_id": "OV006-06",
+   "runners": {
+    "H01": "Tashkhan",
+    "H02": "Dream's Ka",
+    "H03": "The Kalooki Kid",
+    "H04": "Kool Raoul",
+    "H05": "Brace For Landing",
+    "H06": "Las Canals",
+    "H07": "Cave Bridge",
+    "H08": "Tiddesley Wood",
+    "H09": "Cannock Park"
+   },
+   "time": "14:35"
+  },
+  {
+   "course": "Cheltenham",
+   "day": "2026-12-12",
+   "race_id": "OV006-07",
+   "runners": {
+    "H01": "Tokyo Tower",
+    "H02": "Pantile's Gift",
+    "H03": "Don Dandy",
+    "H04": "Royal Bones"
+   },
+   "time": "12:05"
+  },
+  {
+   "course": "Wetherby",
+   "day": "2026-11-25",
+   "race_id": "OV006-08",
+   "runners": {
+    "H01": "Smart Decision",
+    "H02": "Gaelic Rover",
+    "H03": "Kazar Forez",
+    "H04": "Caballo De Guerra",
+    "H05": "Anariza",
+    "H06": "Ninna Collina"
+   },
+   "time": "14:46"
+  },
+  {
+   "course": "Musselburgh",
+   "day": "2026-12-07",
+   "race_id": "OV006-09",
+   "runners": {
+    "H01": "Largy Silver",
+    "H02": "Ballydine Boy",
+    "H03": "Timefortom",
+    "H04": "Hackley Bay",
+    "H05": "Countryman Joe",
+    "H06": "Effortless",
+    "H07": "Hopeless Dancer",
+    "H08": "Bohemond Antioch"
+   },
+   "time": "12:45"
+  },
+  {
+   "course": "Ascot",
+   "day": "2026-12-18",
+   "race_id": "OV006-10",
+   "runners": {
+    "H01": "Casper Charlie",
+    "H02": "Jet Bay",
+    "H03": "Not So Woolly",
+    "H04": "Bedtime Bob",
+    "H05": "Leader Allen",
+    "H06": "Vedivici",
+    "H07": "Seven Airs"
+   },
+   "time": "13:15"
+  }
+ ],
+ "seed": 20261233
+}
