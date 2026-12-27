@@ -137,6 +137,17 @@ pages omit STm), so early pace — the single biggest variable — replays
 from comments alone. Live scoring with card splits has information this
 backtest lacks.
 
+**Lesson 12 — the first weight fit overfit, and was rejected.**
+Conditional logit on November's 526 races (calibrate.py; L2 sweep chosen
+on a validation split inside November): beat the hand-set weights on its
+own month (28.9% vs 25.1%) and LOST on blind December (22.8% vs 24.7%).
+Not shipped. The in-sample weight ranking is still informative — grade
+edge, time form and consistency carry most of the signal — but 526
+races cannot support 15 features. Fix is data, not maths: the Jan–Sep
+harvest (~5,000 more races) runs next, and sectionals (absent from
+results pages, present on cards and in GRI's racecard PDFs) are the
+engine's missing limb. Refit when both are in.
+
 **Next, in order:** (1) fit component weights on the replay data
 (train on Nov, test on Dec — never report the training fit);
 (2) re-run replay with fitted weights; (3) only then consider the
