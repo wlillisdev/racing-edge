@@ -112,8 +112,10 @@ def evaluate(data, pick_fn, label):
 
 def main() -> int:
     conn = sqlite3.connect(DB_PATH)
-    print("collecting replayed races (this takes a minute)...")
-    data = collect(conn, "2026-11-10")
+    replay_from = next((a for a in sys.argv[1:] if not a.startswith("--")),
+                       "2026-11-10")
+    print(f"collecting replayed races from {replay_from} (this takes a while)...")
+    data = collect(conn, replay_from)
     train = [r for r in data if r["date"] < TRAIN_END]
     test = [r for r in data if r["date"] >= TRAIN_END]
     print(f"{len(train)} train races (Nov), {len(test)} test races (Dec)")
