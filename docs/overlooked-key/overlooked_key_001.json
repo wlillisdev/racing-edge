@@ -1,0 +1,161 @@
+{
+ "batch": "001",
+ "races": [
+  {
+   "course": "Wincanton",
+   "day": "2026-12-13",
+   "race_id": "OV001-01",
+   "runners": {
+    "H01": "Lady Litigator",
+    "H02": "That Is Blue",
+    "H03": "Clotilda",
+    "H04": "Basilette"
+   },
+   "time": "15:01"
+  },
+  {
+   "course": "Wetherby",
+   "day": "2026-12-05",
+   "race_id": "OV001-02",
+   "runners": {
+    "H01": "Lipati",
+    "H02": "Static Charm",
+    "H03": "Chillingham",
+    "H04": "Pfingstberg",
+    "H05": "Lou Des Bordes",
+    "H06": "Jessmarvel",
+    "H07": "Northern Olympian",
+    "H08": "Silver Salver"
+   },
+   "time": "12:18"
+  },
+  {
+   "course": "Sedgefield",
+   "day": "2026-12-01",
+   "race_id": "OV001-03",
+   "runners": {
+    "H01": "Knacker Trapper",
+    "H02": "Kaviar Wood",
+    "H03": "Double Indemnity",
+    "H04": "Brave Move",
+    "H05": "Alidam",
+    "H06": "Bahtiyar",
+    "H07": "Ms Cindy Kate"
+   },
+   "time": "13:30"
+  },
+  {
+   "course": "Huntingdon",
+   "day": "2026-12-06",
+   "race_id": "OV001-04",
+   "runners": {
+    "H01": "Port Isaac",
+    "H02": "Forthfactor",
+    "H03": "Burk Flight",
+    "H04": "Fleu Du Glaye",
+    "H05": "Lightning Tiger",
+    "H06": "Don De La Frontera",
+    "H07": "Aquaman",
+    "H08": "Weafers Cross",
+    "H09": "Just Adair",
+    "H10": "Hedgelayers Dream",
+    "H11": "Walk The Hall",
+    "H12": "College Road",
+    "H13": "Looking For Eight",
+    "H14": "Feel Gut",
+    "H15": "Old Court"
+   },
+   "time": "13:18"
+  },
+  {
+   "course": "Leicester",
+   "day": "2026-12-09",
+   "race_id": "OV001-05",
+   "runners": {
+    "H01": "Master Potter",
+    "H02": "Karamel Biscuits",
+    "H03": "Nate Of Spades",
+    "H04": "A Merry Walk",
+    "H05": "Taranis Dubh",
+    "H06": "Storm Dudley",
+    "H07": "Fortis Et Liber"
+   },
+   "time": "13:42"
+  },
+  {
+   "course": "Plumpton",
+   "day": "2026-11-30",
+   "race_id": "OV001-06",
+   "runners": {
+    "H01": "Aj's Diamond",
+    "H02": "Moab",
+    "H03": "Caspari",
+    "H04": "Moon Over America",
+    "H05": "Talakan",
+    "H06": "Tankardstown Diva",
+    "H07": "Mr Jukebox",
+    "H08": "Zarakerjack",
+    "H09": "Goodwin"
+   },
+   "time": "14:20"
+  },
+  {
+   "course": "Wolverhampton",
+   "day": "2026-12-15",
+   "race_id": "OV001-07",
+   "runners": {
+    "H01": "Danehill Star",
+    "H02": "Knowledge",
+    "H03": "Viking Glory",
+    "H04": "Mr Nugget",
+    "H05": "Lunella",
+    "H06": "Galba",
+    "H07": "Oratorical"
+   },
+   "time": "16:30"
+  },
+  {
+   "course": "Wetherby",
+   "day": "2026-11-25",
+   "race_id": "OV001-08",
+   "runners": {
+    "H01": "Gentleman Bill",
+    "H02": "Theatre Tom",
+    "H03": "Time In A Bottle",
+    "H04": "La Lolita",
+    "H05": "Hay Max",
+    "H06": "Dramatic License",
+    "H07": "Mandarb",
+    "H08": "Azahara Palace"
+   },
+   "time": "14:16"
+  },
+  {
+   "course": "Newbury",
+   "day": "2026-11-27",
+   "race_id": "OV001-09",
+   "runners": {
+    "H01": "Tutti Quanti",
+    "H02": "Royal Infantry",
+    "H03": "Taurus Bay",
+    "H04": "Favour And Fortune",
+    "H05": "Catchintsavo"
+   },
+   "time": "13:50"
+  },
+  {
+   "course": "Plumpton",
+   "day": "2026-12-14",
+   "race_id": "OV001-10",
+   "runners": {
+    "H01": "Jubilant",
+    "H02": "Always Busy",
+    "H03": "Ferret Jeeter",
+    "H04": "Melton Mossy",
+    "H05": "Diplomatic Ash"
+   },
+   "time": "13:00"
+  }
+ ],
+ "seed": 20261227
+}
